@@ -27,7 +27,7 @@ author upon reasonable request.
 ```text
 robocat_tasks/              Isaac Lab task code (environment, agents, gait/reward definitions)
 model/source/robots/
-  robocat_description/      URDF robot definitions and meshes (urdf/, meshes/, config/)
+  robocat_description/      URDF robot definitions (urdf/, config/); leg meshes are fetched from Unitree
 mocap/                      Processed cheetah motion reference (.npz/.npy) used for reward shaping
 scripts/                    Training, evaluation, analysis, and report-generation scripts
 reports/                    Result tables (.tsv) backing the paper's tables and figures
@@ -36,6 +36,9 @@ reports/                    Result tables (.tsv) backing the paper's tables and 
 The raw AcinoSet cheetah dataset is not redistributed here; obtain it from the original AcinoSet
 source and regenerate the reference with `scripts/build_cheetah_reference.py` and
 `scripts/triangulate_cheetah.py`.
+
+The Unitree Go2 leg meshes are likewise not redistributed; see
+`model/source/robots/robocat_description/meshes/README.md` for where to obtain them.
 
 ## Random seeds
 
@@ -78,6 +81,8 @@ mobility (S-path), and matched-speed cost-of-transport measurements.
   (`D:\IsaacLabRL\workspace\robocat`). Adjust these to your checkout location before running.
 - Trained checkpoints and raw rollout logs are intentionally excluded from this repository
   because of size; request them from the corresponding author.
+- Unitree Go2 leg meshes are excluded for license safety and must be fetched from Unitree's
+  official repository.
 
 ## License
 
