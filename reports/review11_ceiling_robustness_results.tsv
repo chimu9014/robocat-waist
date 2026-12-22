@@ -1,0 +1,19 @@
+arm	cmd_speed	mode	achieved_speed	fall_rate	recovered_frac	params
+flex4x_ceil	8.5	mass	4.583	0.0811		--mass_scale;1
+flex4x_ceil	8.5	mass	4.509	0.1045		--mass_scale;1.1
+flex4x_ceil	8.5	mass	4.266	0.1221		--mass_scale;1.25
+flex4x_ceil	8.5	impulse	4.628	0.084	0.918	--impulse_vy;0.3
+flex4x_ceil	8.5	impulse	4.626	0.0908	0.9092	--impulse_vy;0.5
+flex4x_ceil	8.5	impulse	4.535	0.0908	0.9131	--impulse_vy;0.8
+rigid4x_ceil	7.0	mass	6.589	0.0186		--mass_scale;1
+rigid4x_ceil	7.0	mass	6.583	0.0205		--mass_scale;1.1
+rigid4x_ceil	7.0	mass	6.586	0.0273		--mass_scale;1.25
+rigid4x_ceil	7.0	impulse	6.756	0.0205	0.959	--impulse_vy;0.3
+rigid4x_ceil	7.0	impulse	6.739	0.0186	0.959	--impulse_vy;0.5
+rigid4x_ceil	7.0	impulse	6.765	0.0137	0.9668	--impulse_vy;0.8
+flex4x_match	7.0	mass	4.371	0.0918		--mass_scale;1
+flex4x_match	7.0	mass	4.389	0.0898		--mass_scale;1.1
+flex4x_match	7.0	mass	4.155	0.0928		--mass_scale;1.25
+flex4x_match	7.0	impulse	4.127	0.085	0.9541	--impulse_vy;0.3
+flex4x_match	7.0	impulse	4.231	0.0762	0.9658	--impulse_vy;0.5
+flex4x_match	7.0	impulse	4.265	0.0732	0.9717	--impulse_vy;0.8

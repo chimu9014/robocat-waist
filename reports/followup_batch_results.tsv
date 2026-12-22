@@ -1,0 +1,90 @@
+retrain	onlyroll	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=3.440 mean_root_z=0.284 waist_rms_rad=0.1168 waist_rms_deg=6.69
+retrain	onlyroll	404	[GAIT] dominant_freq=3.43 Hz
+retrain	onlyroll	404	[PHASE] front_roll_joint: amp=0.121 rad (7.0 deg) phase_vs_RL=+116.4 deg phase_vs_FL=-129.4 deg
+retrain	onlyroll	404	[PHASE] waist_pitch_joint: amp=0.014 rad (0.8 deg) phase_vs_RL=-72.7 deg phase_vs_FL=+41.5 deg
+retrain	onlyroll	404	[PHASE] waist_yaw_joint: amp=0.008 rad (0.5 deg) phase_vs_RL=-59.5 deg phase_vs_FL=+54.7 deg
+retrain	onlyroll	404	[PHASE] rear_roll_joint: amp=0.034 rad (1.9 deg) phase_vs_RL=-159.1 deg phase_vs_FL=-44.9 deg
+retrain	onlyroll	505	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=3.300 mean_root_z=0.277 waist_rms_rad=0.1354 waist_rms_deg=7.76
+retrain	onlyroll	505	[GAIT] dominant_freq=3.29 Hz
+retrain	onlyroll	505	[PHASE] front_roll_joint: amp=0.197 rad (11.3 deg) phase_vs_RL=+119.5 deg phase_vs_FL=-121.9 deg
+retrain	onlyroll	505	[PHASE] waist_pitch_joint: amp=0.018 rad (1.0 deg) phase_vs_RL=-75.8 deg phase_vs_FL=+42.8 deg
+retrain	onlyroll	505	[PHASE] waist_yaw_joint: amp=0.006 rad (0.3 deg) phase_vs_RL=+99.4 deg phase_vs_FL=-142.0 deg
+retrain	onlyroll	505	[PHASE] rear_roll_joint: amp=0.052 rad (3.0 deg) phase_vs_RL=+47.1 deg phase_vs_FL=+165.7 deg
+retrain	onlyyaw	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=0.001 mean_root_z=0.148 waist_rms_rad=0.0607 waist_rms_deg=3.48
+retrain	onlyyaw	404	[GAIT] dominant_freq=2.29 Hz
+retrain	onlyyaw	404	[PHASE] front_roll_joint: amp=0.011 rad (0.6 deg) phase_vs_RL=-59.4 deg phase_vs_FL=-89.3 deg
+retrain	onlyyaw	404	[PHASE] waist_pitch_joint: amp=0.000 rad (0.0 deg) phase_vs_RL=+1.1 deg phase_vs_FL=-28.8 deg
+retrain	onlyyaw	404	[PHASE] waist_yaw_joint: amp=0.000 rad (0.0 deg) phase_vs_RL=-27.6 deg phase_vs_FL=-57.5 deg
+retrain	onlyyaw	404	[PHASE] rear_roll_joint: amp=0.001 rad (0.1 deg) phase_vs_RL=-66.6 deg phase_vs_FL=-96.6 deg
+retrain	onlyyaw	505	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=7.596 mean_root_z=0.278 waist_rms_rad=0.0757 waist_rms_deg=4.34
+retrain	onlyyaw	505	[GAIT] dominant_freq=3.14 Hz
+retrain	onlyyaw	505	[PHASE] front_roll_joint: amp=0.040 rad (2.3 deg) phase_vs_RL=-121.8 deg phase_vs_FL=-50.1 deg
+retrain	onlyyaw	505	[PHASE] waist_pitch_joint: amp=0.040 rad (2.3 deg) phase_vs_RL=-19.7 deg phase_vs_FL=+52.0 deg
+retrain	onlyyaw	505	[PHASE] waist_yaw_joint: amp=0.038 rad (2.2 deg) phase_vs_RL=-36.5 deg phase_vs_FL=+35.2 deg
+retrain	onlyyaw	505	[PHASE] rear_roll_joint: amp=0.003 rad (0.2 deg) phase_vs_RL=-40.4 deg phase_vs_FL=+31.3 deg
+spath	turnflex	4	|   6   | waist_yaw_joint   |  200.000  |  4.000  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.200, 1.200] |      30.000     |    300.000    |
+spath	turnflex	4	[INFO]: Resolved joint names for the action term JointPositionAction: ['front_roll_joint', 'FL_hip_joint', 'FR_hip_joint', 'waist_pitch_joint', 'FL_thigh_joint', 'FR_thigh_joint', 'waist_yaw_joint', 'FL_calf_joint', 'FR_calf_joint', 'rear_roll_joint', 'RL_hip_joint', 'RR_hip_joint', 'RL_thigh_joint', 'RR_thigh_joint', 'RL_calf_joint', 'RR_calf_joint'] [tensor([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15],
+spath	turnflex	4	  leg_torque_sum += float(robot.data.applied_torque[:, leg_idx].abs().sum(dim=-1).mean().item())
+spath	turnflex	4	  "speed_mean": 4.009,
+spath	turnflex	4	  "yaw_track_err_mean_rad_s": 1.188,
+spath	turnflex	4	  "lateral_vel_mean": 0.021,
+spath	turnflex	4	  "leg_torque_sum_Nm": 63.22,
+spath	turnflex	4	  "waist_yaw_abs_mean_deg": 9.67,
+spath	turnflex	4	  "waist_yaw_max_deg": 24.91,
+spath	turnflex	4	  "waist_roll_abs_mean_deg": 55.73
+spath	turnflex	4	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_4mps_a2.5.json
+spath	turnflex	5	|   6   | waist_yaw_joint   |  200.000  |  4.000  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.200, 1.200] |      30.000     |    300.000    |
+spath	turnflex	5	[INFO]: Resolved joint names for the action term JointPositionAction: ['front_roll_joint', 'FL_hip_joint', 'FR_hip_joint', 'waist_pitch_joint', 'FL_thigh_joint', 'FR_thigh_joint', 'waist_yaw_joint', 'FL_calf_joint', 'FR_calf_joint', 'rear_roll_joint', 'RL_hip_joint', 'RR_hip_joint', 'RL_thigh_joint', 'RR_thigh_joint', 'RL_calf_joint', 'RR_calf_joint'] [tensor([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15],
+spath	turnflex	5	  leg_torque_sum += float(robot.data.applied_torque[:, leg_idx].abs().sum(dim=-1).mean().item())
+spath	turnflex	5	  "speed_mean": 4.83,
+spath	turnflex	5	  "yaw_track_err_mean_rad_s": 1.236,
+spath	turnflex	5	  "lateral_vel_mean": 0.557,
+spath	turnflex	5	  "leg_torque_sum_Nm": 63.8,
+spath	turnflex	5	  "waist_yaw_abs_mean_deg": 9.07,
+spath	turnflex	5	  "waist_yaw_max_deg": 22.13,
+spath	turnflex	5	  "waist_roll_abs_mean_deg": 56.0
+spath	turnflex	5	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_5mps_a2.5.json
+spath	turnflex	4.0	|   6   | waist_yaw_joint   |  200.000  |  4.000  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.200, 1.200] |      30.000     |    300.000    |
+spath	turnflex	4.0	[INFO]: Resolved joint names for the action term JointPositionAction: ['front_roll_joint', 'FL_hip_joint', 'FR_hip_joint', 'waist_pitch_joint', 'FL_thigh_joint', 'FR_thigh_joint', 'waist_yaw_joint', 'FL_calf_joint', 'FR_calf_joint', 'rear_roll_joint', 'RL_hip_joint', 'RR_hip_joint', 'RL_thigh_joint', 'RR_thigh_joint', 'RL_calf_joint', 'RR_calf_joint'] [tensor([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15],
+spath	turnflex	4.0	  leg_torque_sum += float(robot.data.applied_torque[:, leg_idx].abs().sum(dim=-1).mean().item())
+spath	turnflex	4.0	  "speed_mean": 3.95,
+spath	turnflex	4.0	  "yaw_track_err_mean_rad_s": 1.725,
+spath	turnflex	4.0	  "lateral_vel_mean": -0.227,
+spath	turnflex	4.0	  "leg_torque_sum_Nm": 63.54,
+spath	turnflex	4.0	  "waist_yaw_abs_mean_deg": 10.17,
+spath	turnflex	4.0	  "waist_yaw_max_deg": 31.76,
+spath	turnflex	4.0	  "waist_roll_abs_mean_deg": 53.25
+spath	turnflex	4.0	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_4.0mps_a3.5.json
+spath	turnlocked	4	|   6   | waist_yaw_joint   |  200.000  |  4.000  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.200, 1.200] |      30.000     |    300.000    |
+spath	turnlocked	4	[INFO]: Resolved joint names for the action term JointPositionAction: ['front_roll_joint', 'FL_hip_joint', 'FR_hip_joint', 'waist_pitch_joint', 'FL_thigh_joint', 'FR_thigh_joint', 'waist_yaw_joint', 'FL_calf_joint', 'FR_calf_joint', 'rear_roll_joint', 'RL_hip_joint', 'RR_hip_joint', 'RL_thigh_joint', 'RR_thigh_joint', 'RL_calf_joint', 'RR_calf_joint'] [tensor([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15],
+spath	turnlocked	4	  leg_torque_sum += float(robot.data.applied_torque[:, leg_idx].abs().sum(dim=-1).mean().item())
+spath	turnlocked	4	  "speed_mean": 3.887,
+spath	turnlocked	4	  "yaw_track_err_mean_rad_s": 1.277,
+spath	turnlocked	4	  "lateral_vel_mean": -0.286,
+spath	turnlocked	4	  "leg_torque_sum_Nm": 67.51,
+spath	turnlocked	4	  "waist_yaw_abs_mean_deg": 2.1,
+spath	turnlocked	4	  "waist_yaw_max_deg": 5.31,
+spath	turnlocked	4	  "waist_roll_abs_mean_deg": 2.5
+spath	turnlocked	4	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_4mps_a2.5.json
+spath	turnlocked	5	|   6   | waist_yaw_joint   |  200.000  |  4.000  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.200, 1.200] |      30.000     |    300.000    |
+spath	turnlocked	5	[INFO]: Resolved joint names for the action term JointPositionAction: ['front_roll_joint', 'FL_hip_joint', 'FR_hip_joint', 'waist_pitch_joint', 'FL_thigh_joint', 'FR_thigh_joint', 'waist_yaw_joint', 'FL_calf_joint', 'FR_calf_joint', 'rear_roll_joint', 'RL_hip_joint', 'RR_hip_joint', 'RL_thigh_joint', 'RR_thigh_joint', 'RL_calf_joint', 'RR_calf_joint'] [tensor([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15],
+spath	turnlocked	5	  leg_torque_sum += float(robot.data.applied_torque[:, leg_idx].abs().sum(dim=-1).mean().item())
+spath	turnlocked	5	  "speed_mean": 4.817,
+spath	turnlocked	5	  "yaw_track_err_mean_rad_s": 1.302,
+spath	turnlocked	5	  "lateral_vel_mean": -0.076,
+spath	turnlocked	5	  "leg_torque_sum_Nm": 69.53,
+spath	turnlocked	5	  "waist_yaw_abs_mean_deg": 2.13,
+spath	turnlocked	5	  "waist_yaw_max_deg": 5.52,
+spath	turnlocked	5	  "waist_roll_abs_mean_deg": 2.35
+spath	turnlocked	5	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_5mps_a2.5.json
+spath	turnlocked	4.0	|   6   | waist_yaw_joint   |  200.000  |  4.000  |  0.000   |      0.000      |      0.000       |      0.000       | [-1.200, 1.200] |      30.000     |    300.000    |
+spath	turnlocked	4.0	[INFO]: Resolved joint names for the action term JointPositionAction: ['front_roll_joint', 'FL_hip_joint', 'FR_hip_joint', 'waist_pitch_joint', 'FL_thigh_joint', 'FR_thigh_joint', 'waist_yaw_joint', 'FL_calf_joint', 'FR_calf_joint', 'rear_roll_joint', 'RL_hip_joint', 'RR_hip_joint', 'RL_thigh_joint', 'RR_thigh_joint', 'RL_calf_joint', 'RR_calf_joint'] [tensor([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15],
+spath	turnlocked	4.0	  leg_torque_sum += float(robot.data.applied_torque[:, leg_idx].abs().sum(dim=-1).mean().item())
+spath	turnlocked	4.0	  "speed_mean": 3.893,
+spath	turnlocked	4.0	  "yaw_track_err_mean_rad_s": 1.841,
+spath	turnlocked	4.0	  "lateral_vel_mean": -0.183,
+spath	turnlocked	4.0	  "leg_torque_sum_Nm": 67.62,
+spath	turnlocked	4.0	  "waist_yaw_abs_mean_deg": 2.07,
+spath	turnlocked	4.0	  "waist_yaw_max_deg": 5.28,
+spath	turnlocked	4.0	  "waist_roll_abs_mean_deg": 2.71
+spath	turnlocked	4.0	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_4.0mps_a3.5.json

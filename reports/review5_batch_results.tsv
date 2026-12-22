@@ -1,0 +1,34 @@
+flex_ws	cmd=8.4 -> v=7.90 fall=0.1% cot=1.038 waistP=75.6W legP=1211.3W flight=0.71 stride_f=3.09Hz stride_L=2.56m duty_FL=0.16
+lockpitch_s101	cmd=8.4 -> v=7.89 fall=0.1% cot=1.006 waistP=80.5W legP=1164.4W flight=0.72 stride_f=2.97Hz stride_L=2.65m duty_FL=0.15
+lockpitch_s202	cmd=8.4 -> v=7.88 fall=0.1% cot=1.018 waistP=86.2W legP=1172.0W flight=0.72 stride_f=2.97Hz stride_L=2.65m duty_FL=0.16
+lockpitch_s303	cmd=8.4 -> v=7.87 fall=0.0% cot=1.027 waistP=82.9W legP=1186.6W flight=0.72 stride_f=2.93Hz stride_L=2.69m duty_FL=0.16
+lockroll_s101	cmd=8.4 -> v=7.82 fall=0.0% cot=1.012 waistP=89.3W legP=1152.4W flight=0.72 stride_f=2.99Hz stride_L=2.62m duty_FL=0.15
+lockroll_s202	cmd=8.4 -> v=7.97 fall=0.0% cot=1.008 waistP=84.8W legP=1176.1W flight=0.73 stride_f=3.01Hz stride_L=2.64m duty_FL=0.15
+lockroll_s303	cmd=8.4 -> v=7.89 fall=0.1% cot=0.985 waistP=83.0W legP=1136.7W flight=0.73 stride_f=2.90Hz stride_L=2.72m duty_FL=0.14
+lockyaw_s101	cmd=8.4 -> v=7.86 fall=0.1% cot=1.058 waistP=81.2W legP=1223.7W flight=0.72 stride_f=3.03Hz stride_L=2.59m duty_FL=0.15
+lockyaw_s202	cmd=8.4 -> v=7.83 fall=0.1% cot=1.055 waistP=76.1W legP=1220.7W flight=0.72 stride_f=2.99Hz stride_L=2.62m duty_FL=0.15
+lockyaw_s303	cmd=8.4 -> v=7.69 fall=0.1% cot=1.073 waistP=80.9W legP=1213.3W flight=0.72 stride_f=3.05Hz stride_L=2.52m duty_FL=0.15
+onlypitch_s101	cmd=8.4 -> v=7.86 fall=0.1% cot=1.028 waistP=70.5W legP=1199.1W flight=0.72 stride_f=3.11Hz stride_L=2.53m duty_FL=0.15
+onlypitch_s202	cmd=8.4 -> v=7.23 fall=0.0% cot=1.096 waistP=63.4W legP=1181.1W flight=0.71 stride_f=3.01Hz stride_L=2.40m duty_FL=0.16
+onlypitch_s303	cmd=8.4 -> v=6.98 fall=0.1% cot=1.111 waistP=62.4W legP=1155.3W flight=0.70 stride_f=3.08Hz stride_L=2.27m duty_FL=0.16
+onlyroll_s101	cmd=8.4 -> v=3.42 fall=0.1% cot=1.190 waistP=25.7W legP=613.1W flight=0.65 stride_f=3.20Hz stride_L=1.07m duty_FL=0.20
+onlyroll_s202	cmd=8.4 -> v=3.27 fall=0.5% cot=1.255 waistP=25.6W legP=618.2W flight=0.65 stride_f=3.21Hz stride_L=1.02m duty_FL=0.21
+onlyroll_s303	cmd=8.4 -> v=6.75 fall=0.1% cot=1.117 waistP=78.1W legP=1106.0W flight=0.70 stride_f=2.96Hz stride_L=2.28m duty_FL=0.17
+onlyroll_s404	cmd=8.4 -> v=3.43 fall=0.2% cot=1.232 waistP=21.6W legP=642.2W flight=0.65 stride_f=3.25Hz stride_L=1.06m duty_FL=0.20
+onlyroll_s505	cmd=8.4 -> v=3.31 fall=0.1% cot=1.223 waistP=23.7W legP=612.4W flight=0.65 stride_f=3.20Hz stride_L=1.03m duty_FL=0.19
+onlyyaw_s101	cmd=8.4 -> v=7.86 fall=0.1% cot=1.058 waistP=96.9W legP=1207.6W flight=0.72 stride_f=2.91Hz stride_L=2.70m duty_FL=0.16
+onlyyaw_s202	cmd=8.4 -> v=3.48 fall=0.0% cot=1.237 waistP=10.8W legP=665.3W flight=0.67 stride_f=3.21Hz stride_L=1.08m duty_FL=0.18
+onlyyaw_s303	cmd=8.4 -> v=6.82 fall=0.0% cot=1.102 waistP=82.5W legP=1097.0W flight=0.69 stride_f=3.07Hz stride_L=2.22m duty_FL=0.17
+onlyyaw_s404	cmd=8.4 -> v=0.00 fall=0.1% cot=5.150 waistP=3.9W legP=4.2W flight=0.00 stride_f=0.00Hz stride_L=0.00m duty_FL=1.00
+onlyyaw_s505	cmd=8.4 -> v=7.59 fall=0.2% cot=1.065 waistP=98.0W legP=1171.5W flight=0.71 stride_f=3.06Hz stride_L=2.48m duty_FL=0.16
+locked_s101	cmd=8.4 -> v=3.40 fall=0.2% cot=1.162 waistP=11.9W legP=608.6W flight=0.66 stride_f=3.37Hz stride_L=1.01m duty_FL=0.19
+locked_s202	cmd=8.4 -> v=3.59 fall=0.0% cot=1.205 waistP=9.9W legP=669.5W flight=0.66 stride_f=3.32Hz stride_L=1.08m duty_FL=0.19
+locked_s303	cmd=8.4 -> v=3.44 fall=0.1% cot=1.155 waistP=11.1W legP=612.4W flight=0.66 stride_f=3.24Hz stride_L=1.06m duty_FL=0.19
+flex_ss3_3	cmd=3.3 -> v=2.97 fall=1.6% cot=1.510 waistP=119.5W legP=584.2W flight=0.54 stride_f=3.63Hz stride_L=0.82m duty_FL=0.34
+flex_ss3_5	cmd=3.5 -> v=3.16 fall=1.8% cot=1.447 waistP=117.7W legP=598.8W flight=0.54 stride_f=3.62Hz stride_L=0.87m duty_FL=0.33
+locked101_ss3_3	cmd=3.3 -> v=2.63 fall=0.2% cot=1.256 waistP=41.2W legP=477.4W flight=0.55 stride_f=4.07Hz stride_L=0.65m duty_FL=0.30
+locked101_ss3_5	cmd=3.5 -> v=2.75 fall=0.1% cot=1.224 waistP=40.1W legP=489.2W flight=0.56 stride_f=4.06Hz stride_L=0.68m duty_FL=0.28
+flex_ws	cmd=8.4 -> v=7.89 fall=0.0% waist_net=+0.45J pos=0.98J neg=-0.53J leg_net=+21.43J
+locked_s101	cmd=8.4 -> v=3.40 fall=0.2% waist_net=-0.07J pos=0.08J neg=-0.16J leg_net=+8.67J
+onlypitch_s101	cmd=8.4 -> v=7.82 fall=0.1% waist_net=-0.58J pos=0.41J neg=-0.99J leg_net=+21.46J
+lockpitch_s101	cmd=8.4 -> v=7.93 fall=0.0% waist_net=+0.54J pos=1.08J neg=-0.54J leg_net=+20.81J

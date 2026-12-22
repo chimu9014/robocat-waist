@@ -1,0 +1,6 @@
+101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextend speed_cmd=8.4 achieved_vx=-0.004 mean_root_z=0.093 waist_rms_rad=0.1869 waist_rms_deg=10.71
+101	[GAIT] dominant_freq=0.57 Hz
+202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextend speed_cmd=8.4 achieved_vx=-0.001 mean_root_z=0.096 waist_rms_rad=0.7047 waist_rms_deg=40.38
+202	[GAIT] dominant_freq=0.57 Hz
+303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextend speed_cmd=8.4 achieved_vx=0.000 mean_root_z=0.141 waist_rms_rad=0.8408 waist_rms_deg=48.18
+303	[GAIT] dominant_freq=0.57 Hz

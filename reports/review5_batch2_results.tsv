@@ -1,0 +1,11 @@
+footfall_flex	[OK] saved footfall-order probe to D:\IsaacLabRL\workspace\robocat\reports\review5_footfall_flex.json
+footfall_locked	[OK] saved footfall-order probe to D:\IsaacLabRL\workspace\robocat\reports\review5_footfall_locked.json
+spath_flex_easy	[RESULT] speed=4.0 amp=2.5 fall=0.0% completion=100.0% speed_keep=3.86 heading_err=0.718
+spath_flex_easy	[OK] saved S-path trajectory to D:\IsaacLabRL\workspace\robocat\reports\review5_spath_flex_easy.json
+spath_locked_easy	[RESULT] speed=4.0 amp=2.5 fall=0.0% completion=100.0% speed_keep=3.96 heading_err=0.501
+spath_locked_easy	[OK] saved S-path trajectory to D:\IsaacLabRL\workspace\robocat\reports\review5_spath_locked_easy.json
+spath_flex_hard	[RESULT] speed=4.0 amp=3.5 fall=0.0% completion=100.0% speed_keep=4.01 heading_err=0.814
+spath_flex_hard	[OK] saved S-path trajectory to D:\IsaacLabRL\workspace\robocat\reports\review5_spath_flex_hard.json
+spath_locked_hard	[RESULT] speed=4.0 amp=3.5 fall=0.0% completion=100.0% speed_keep=3.99 heading_err=0.725
+spath_locked_hard	[OK] saved S-path trajectory to D:\IsaacLabRL\workspace\robocat\reports\review5_spath_locked_hard.json
+rollbias_flex	[OK] saved roll-bias probe to D:\IsaacLabRL\workspace\robocat\reports\review5_rollbias_flex.json

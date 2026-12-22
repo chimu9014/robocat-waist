@@ -1,0 +1,21 @@
+arm	mode	achieved_speed	fall_rate	recovered_frac	params
+flex	mass	7.75	0.0029		--mass_scale;1.5
+flex	mass	7.698	0.002		--mass_scale;1.75
+flex	impulse	8.268	0.0049	0.9834	--impulse_vy;1
+flex	impulse	8.198	0.0049	0.9756	--impulse_vy;1.2
+flex	impulse	8.237	0.0029	0.9814	--impulse_vy;1.5
+locked	mass	3.454	0.0068		--mass_scale;1.5
+locked	mass	3.465	0.0068		--mass_scale;1.75
+locked	impulse	3.454	0.0039	0.0	--impulse_vy;1
+locked	impulse	3.479	0.0039	0.0	--impulse_vy;1.2
+locked	impulse	3.479	0.001	0.0	--impulse_vy;1.5
+lockpitch	mass	7.888	0.0		--mass_scale;1.5
+lockpitch	mass	7.81	0.001		--mass_scale;1.75
+lockpitch	impulse	8.263	0.0029	0.9834	--impulse_vy;1
+lockpitch	impulse	8.324	0.002	0.9932	--impulse_vy;1.2
+lockpitch	impulse	8.284	0.0049	0.9854	--impulse_vy;1.5
+onlypitch	mass	7.735	0.0029		--mass_scale;1.5
+onlypitch	mass	7.605	0.0078		--mass_scale;1.75
+onlypitch	impulse	8.241	0.0	0.9902	--impulse_vy;1
+onlypitch	impulse	8.197	0.0	0.9854	--impulse_vy;1.2
+onlypitch	impulse	8.188	0.002	0.9863	--impulse_vy;1.5

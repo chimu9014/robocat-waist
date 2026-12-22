@@ -1,0 +1,12 @@
+K100	42	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendK100 speed_cmd=8.4 achieved_vx=7.908 mean_root_z=0.302 waist_rms_rad=0.2329 waist_rms_deg=13.34
+K100	42	[GAIT] dominant_freq=2.86 Hz
+K100	42	[PHASE] front_roll_joint: amp=0.205 rad (11.8 deg) phase_vs_RL=+158.7 deg phase_vs_FL=-149.0 deg
+K100	42	[PHASE] waist_pitch_joint: amp=0.055 rad (3.1 deg) phase_vs_RL=-1.5 deg phase_vs_FL=+50.8 deg
+K100	42	[PHASE] waist_yaw_joint: amp=0.031 rad (1.8 deg) phase_vs_RL=-38.5 deg phase_vs_FL=+13.8 deg
+K100	42	[PHASE] rear_roll_joint: amp=0.178 rad (10.2 deg) phase_vs_RL=+56.8 deg phase_vs_FL=+109.2 deg
+K400	42	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendK400 speed_cmd=8.4 achieved_vx=7.892 mean_root_z=0.297 waist_rms_rad=0.2049 waist_rms_deg=11.74
+K400	42	[GAIT] dominant_freq=3.00 Hz
+K400	42	[PHASE] front_roll_joint: amp=0.279 rad (16.0 deg) phase_vs_RL=+134.5 deg phase_vs_FL=-169.9 deg
+K400	42	[PHASE] waist_pitch_joint: amp=0.053 rad (3.0 deg) phase_vs_RL=+7.4 deg phase_vs_FL=+63.0 deg
+K400	42	[PHASE] waist_yaw_joint: amp=0.015 rad (0.8 deg) phase_vs_RL=-32.3 deg phase_vs_FL=+23.2 deg
+K400	42	[PHASE] rear_roll_joint: amp=0.057 rad (3.3 deg) phase_vs_RL=+83.2 deg phase_vs_FL=+138.8 deg

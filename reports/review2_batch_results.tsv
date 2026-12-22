@@ -1,0 +1,6 @@
+OnlyRollNoPitchRew	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRollNoPitchRew speed_cmd=8.4 achieved_vx=3.519 mean_root_z=0.266 waist_rms_rad=0.1704 waist_rms_deg=9.76
+OnlyRollNoPitchRew	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRollNoPitchRew speed_cmd=8.4 achieved_vx=3.393 mean_root_z=0.270 waist_rms_rad=0.1218 waist_rms_deg=6.98
+OnlyRollNoPitchRew	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRollNoPitchRew speed_cmd=8.4 achieved_vx=7.879 mean_root_z=0.284 waist_rms_rad=0.2884 waist_rms_deg=16.52
+OnlyYawNoPitchRew	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYawNoPitchRew speed_cmd=8.4 achieved_vx=7.626 mean_root_z=0.273 waist_rms_rad=0.0905 waist_rms_deg=5.19
+OnlyYawNoPitchRew	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYawNoPitchRew speed_cmd=8.4 achieved_vx=3.623 mean_root_z=0.260 waist_rms_rad=0.0444 waist_rms_deg=2.54
+OnlyYawNoPitchRew	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYawNoPitchRew speed_cmd=8.4 achieved_vx=7.518 mean_root_z=0.277 waist_rms_rad=0.0904 waist_rms_deg=5.18

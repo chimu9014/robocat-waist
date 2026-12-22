@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+*.json
+checkpoints/
+logs/
+.venv/
+venv/
+model/isaac/
+.runtime_tmp/
+*.usda
+*.usd

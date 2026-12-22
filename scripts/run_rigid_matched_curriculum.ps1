@@ -1,0 +1,93 @@
+param(
+    [int[]]$Seeds = @(101, 202, 303),
+    [int]$Stage1Iters = 600,
+    [int]$Stage2Iters = 3000
+)
+
+$ErrorActionPreference = "Continue"
+
+$root = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot "..\..\.."))
+. (Join-Path $root "env\config\activate.ps1")
+
+$python = Join-Path $root "env\isaaclab\.venv\Scripts\python.exe"
+$robocatDir = Join-Path $root "workspace\robocat"
+$env:PYTHONPATH = "$robocatDir;$($env:PYTHONPATH)"
+
+$trainPy = Join-Path $robocatDir "scripts\train_mocap_deferred.py"
+$cotProbe = Join-Path $robocatDir "scripts\cot_probe_deferred.py"
+$reportDir = Join-Path $robocatDir "reports"
+$runsRoot = Join-Path $root "env\isaaclab\logs\rsl_rl"
+
+$logFile = Join-Path $reportDir "rigid_matched_curriculum_log.txt"
+$resultsFile = Join-Path $reportDir "rigid_matched_curriculum_results.tsv"
+
+function Log($msg) {
+    $line = "{0}  {1}" -f (Get-Date -Format "yyyy-MM-dd HH:mm:ss"), $msg
+    Add-Content -Path $logFile -Value $line
+    Write-Host $line
+}
+
+function Record($key, $line) {
+    Add-Content -Path $resultsFile -Value ("{0}`t{1}" -f $key, $line)
+}
+
+function Find-LatestModel($expName) {
+    return Get-ChildItem -Path (Join-Path $runsRoot $expName) -Recurse -Filter "model_*.pt" -ErrorAction SilentlyContinue |
+        Sort-Object LastWriteTime -Descending | Select-Object -First 1 -ExpandProperty FullName
+}
+
+function Invoke-DeferredTrain($task, $expName, $checkpoint, $seed, $iters) {
+    $args = @(
+        $trainPy, "--task", $task, "--num_envs", "4096", "--max_iterations", "$iters",
+        "--experiment_name", $expName, "--seed", "$seed",
+        "--physics", "isaacsim_physx", "--device", "cuda:0"
+    )
+    if ($checkpoint) { $args += @("--checkpoint", $checkpoint) }
+    & $python @args 2>&1 | ForEach-Object {
+        $s = "$_"
+        if ($s -match "Logging experiment|Learning iteration|Training time|Failed|fatal|ERROR|Traceback|Unable to process|Permission") {
+            Log "  [train $expName] $s"
+        }
+    }
+}
+
+function Run-CotProbe($key, $task, $checkpoint, [double[]]$speeds, $outBase) {
+    foreach ($sp in $speeds) {
+        $outJson = "${outBase}_${sp}.json"
+        $args = @(
+            $cotProbe, "--task", $task, "--checkpoint", $checkpoint, "--speed", "$sp",
+            "--num_envs", "2048", "--num_steps", "300", "--skip", "50",
+            "--device", "cuda:0", "--out", $outJson
+        )
+        & $python @args 2>&1 | ForEach-Object {
+            $s = "$_"
+            if ($s -match "cmd=") { Record $key $s }
+            if ($s -match "ERROR|Traceback|fatal|Unable to process|Permission") { Log "  [probe $key] $s" }
+        }
+    }
+}
+
+$stage69 = "Isaac-Velocity-Flat-RoboCat-RigidMocapBasePitchBody2xFullextendStage69"
+$stageHigh = "Isaac-Velocity-Flat-RoboCat-RigidMocapBasePitchBody2xFullextend"
+
+Log "=== rigid matched-curriculum start, seeds=$($Seeds -join ',') ==="
+
+foreach ($s in $Seeds) {
+    $e1 = "robocat_rigid_matched_stage69_s$s"
+    $e2 = "robocat_rigid_matched_high_s$s"
+
+    Log "train stage1 seed=$s (6-9 m/s, from scratch, $Stage1Iters iters)"
+    Invoke-DeferredTrain $stage69 $e1 "" $s $Stage1Iters
+    $m1 = Find-LatestModel $e1
+    if (-not $m1) { Log "FAIL stage1 seed=${s}: no checkpoint"; continue }
+
+    Log "train stage2 seed=$s (8-11 m/s, warm-start, $Stage2Iters iters)"
+    Invoke-DeferredTrain $stageHigh $e2 $m1 $s $Stage2Iters
+    $m2 = Find-LatestModel $e2
+    if (-not $m2) { Log "FAIL stage2 seed=${s}: no checkpoint"; continue }
+
+    Log "probe seed=$s at 7.5/8.4/9.0 m/s"
+    Run-CotProbe "rigid_matched_s$s" $stageHigh $m2 @(7.5, 8.4, 9.0) (Join-Path $reportDir "rigid_matched_s$s")
+}
+
+Log "=== rigid matched-curriculum done ==="

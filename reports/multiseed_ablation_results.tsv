@@ -1,0 +1,318 @@
+eval	mainline	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextend speed_cmd=8.4 achieved_vx=7.819 mean_root_z=0.296 waist_rms_rad=0.2050 waist_rms_deg=11.75
+eval	mainline	101	[GAIT] dominant_freq=3.14 Hz
+eval	mainline	101	[PHASE] front_roll_joint: amp=0.172 rad (9.9 deg) phase_vs_RL=+121.8 deg phase_vs_FL=-167.9 deg
+eval	mainline	101	[PHASE] waist_pitch_joint: amp=0.025 rad (1.4 deg) phase_vs_RL=-13.7 deg phase_vs_FL=+56.6 deg
+eval	mainline	101	[PHASE] waist_yaw_joint: amp=0.011 rad (0.6 deg) phase_vs_RL=+21.2 deg phase_vs_FL=+91.5 deg
+eval	mainline	101	[PHASE] rear_roll_joint: amp=0.095 rad (5.4 deg) phase_vs_RL=+46.2 deg phase_vs_FL=+116.5 deg
+eval	mainline	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextend speed_cmd=8.4 achieved_vx=7.899 mean_root_z=0.295 waist_rms_rad=0.1989 waist_rms_deg=11.40
+eval	mainline	202	[GAIT] dominant_freq=3.14 Hz
+eval	mainline	202	[PHASE] front_roll_joint: amp=0.202 rad (11.6 deg) phase_vs_RL=+119.3 deg phase_vs_FL=-173.0 deg
+eval	mainline	202	[PHASE] waist_pitch_joint: amp=0.032 rad (1.9 deg) phase_vs_RL=-16.0 deg phase_vs_FL=+51.7 deg
+eval	mainline	202	[PHASE] waist_yaw_joint: amp=0.010 rad (0.6 deg) phase_vs_RL=+12.4 deg phase_vs_FL=+80.1 deg
+eval	mainline	202	[PHASE] rear_roll_joint: amp=0.095 rad (5.5 deg) phase_vs_RL=+26.9 deg phase_vs_FL=+94.6 deg
+eval	mainline	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextend speed_cmd=8.4 achieved_vx=7.890 mean_root_z=0.295 waist_rms_rad=0.1993 waist_rms_deg=11.42
+eval	mainline	303	[GAIT] dominant_freq=3.14 Hz
+eval	mainline	303	[PHASE] front_roll_joint: amp=0.157 rad (9.0 deg) phase_vs_RL=+122.5 deg phase_vs_FL=-167.8 deg
+eval	mainline	303	[PHASE] waist_pitch_joint: amp=0.031 rad (1.8 deg) phase_vs_RL=-16.2 deg phase_vs_FL=+53.5 deg
+eval	mainline	303	[PHASE] waist_yaw_joint: amp=0.012 rad (0.7 deg) phase_vs_RL=-34.0 deg phase_vs_FL=+35.7 deg
+eval	mainline	303	[PHASE] rear_roll_joint: amp=0.145 rad (8.3 deg) phase_vs_RL=+56.6 deg phase_vs_FL=+126.3 deg
+eval	mainline	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextend speed_cmd=8.4 achieved_vx=7.898 mean_root_z=0.295 waist_rms_rad=0.1983 waist_rms_deg=11.36
+eval	mainline	404	[GAIT] dominant_freq=3.14 Hz
+eval	mainline	404	[PHASE] front_roll_joint: amp=0.210 rad (12.1 deg) phase_vs_RL=+131.8 deg phase_vs_FL=-167.5 deg
+eval	mainline	404	[PHASE] waist_pitch_joint: amp=0.052 rad (3.0 deg) phase_vs_RL=-10.3 deg phase_vs_FL=+50.3 deg
+eval	mainline	404	[PHASE] waist_yaw_joint: amp=0.023 rad (1.3 deg) phase_vs_RL=-10.3 deg phase_vs_FL=+50.3 deg
+eval	mainline	404	[PHASE] rear_roll_joint: amp=0.131 rad (7.5 deg) phase_vs_RL=+50.0 deg phase_vs_FL=+110.7 deg
+eval	locked	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLocked speed_cmd=8.4 achieved_vx=3.334 mean_root_z=0.272 waist_rms_rad=0.0314 waist_rms_deg=1.80
+eval	locked	101	[GAIT] dominant_freq=3.57 Hz
+eval	locked	101	[PHASE] front_roll_joint: amp=0.014 rad (0.8 deg) phase_vs_RL=+117.2 deg phase_vs_FL=-126.8 deg
+eval	locked	101	[PHASE] waist_pitch_joint: amp=0.019 rad (1.1 deg) phase_vs_RL=-57.7 deg phase_vs_FL=+58.3 deg
+eval	locked	101	[PHASE] waist_yaw_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=-76.0 deg phase_vs_FL=+40.0 deg
+eval	locked	101	[PHASE] rear_roll_joint: amp=0.002 rad (0.1 deg) phase_vs_RL=+111.7 deg phase_vs_FL=-132.3 deg
+eval	locked	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLocked speed_cmd=8.4 achieved_vx=3.355 mean_root_z=0.272 waist_rms_rad=0.0306 waist_rms_deg=1.75
+eval	locked	202	[GAIT] dominant_freq=3.57 Hz
+eval	locked	202	[PHASE] front_roll_joint: amp=0.014 rad (0.8 deg) phase_vs_RL=+128.9 deg phase_vs_FL=-116.6 deg
+eval	locked	202	[PHASE] waist_pitch_joint: amp=0.013 rad (0.8 deg) phase_vs_RL=-65.6 deg phase_vs_FL=+48.9 deg
+eval	locked	202	[PHASE] waist_yaw_joint: amp=0.011 rad (0.7 deg) phase_vs_RL=+135.7 deg phase_vs_FL=-109.8 deg
+eval	locked	202	[PHASE] rear_roll_joint: amp=0.002 rad (0.1 deg) phase_vs_RL=+136.0 deg phase_vs_FL=-109.5 deg
+eval	locked	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLocked speed_cmd=8.4 achieved_vx=3.364 mean_root_z=0.272 waist_rms_rad=0.0305 waist_rms_deg=1.75
+eval	locked	303	[GAIT] dominant_freq=3.57 Hz
+eval	locked	303	[PHASE] front_roll_joint: amp=0.019 rad (1.1 deg) phase_vs_RL=+103.6 deg phase_vs_FL=-138.9 deg
+eval	locked	303	[PHASE] waist_pitch_joint: amp=0.021 rad (1.2 deg) phase_vs_RL=-82.9 deg phase_vs_FL=+34.6 deg
+eval	locked	303	[PHASE] waist_yaw_joint: amp=0.010 rad (0.5 deg) phase_vs_RL=+52.8 deg phase_vs_FL=+170.3 deg
+eval	locked	303	[PHASE] rear_roll_joint: amp=0.002 rad (0.1 deg) phase_vs_RL=+101.8 deg phase_vs_FL=-140.7 deg
+eval	locked	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLocked speed_cmd=8.4 achieved_vx=3.356 mean_root_z=0.272 waist_rms_rad=0.0309 waist_rms_deg=1.77
+eval	locked	404	[GAIT] dominant_freq=3.43 Hz
+eval	locked	404	[PHASE] front_roll_joint: amp=0.012 rad (0.7 deg) phase_vs_RL=+156.1 deg phase_vs_FL=-90.6 deg
+eval	locked	404	[PHASE] waist_pitch_joint: amp=0.015 rad (0.8 deg) phase_vs_RL=-57.3 deg phase_vs_FL=+55.9 deg
+eval	locked	404	[PHASE] waist_yaw_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=-138.2 deg phase_vs_FL=-24.9 deg
+eval	locked	404	[PHASE] rear_roll_joint: amp=0.002 rad (0.1 deg) phase_vs_RL=+139.9 deg phase_vs_FL=-106.9 deg
+eval	lockpitch	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockPitch speed_cmd=8.4 achieved_vx=7.856 mean_root_z=0.286 waist_rms_rad=0.3355 waist_rms_deg=19.22
+eval	lockpitch	101	[GAIT] dominant_freq=3.00 Hz
+eval	lockpitch	101	[PHASE] front_roll_joint: amp=0.254 rad (14.5 deg) phase_vs_RL=+162.9 deg phase_vs_FL=-133.3 deg
+eval	lockpitch	101	[PHASE] waist_pitch_joint: amp=0.031 rad (1.8 deg) phase_vs_RL=-36.9 deg phase_vs_FL=+27.0 deg
+eval	lockpitch	101	[PHASE] waist_yaw_joint: amp=0.023 rad (1.3 deg) phase_vs_RL=-65.4 deg phase_vs_FL=-1.5 deg
+eval	lockpitch	101	[PHASE] rear_roll_joint: amp=0.151 rad (8.7 deg) phase_vs_RL=+54.0 deg phase_vs_FL=+117.8 deg
+eval	lockpitch	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockPitch speed_cmd=8.4 achieved_vx=7.922 mean_root_z=0.286 waist_rms_rad=0.3321 waist_rms_deg=19.03
+eval	lockpitch	202	[GAIT] dominant_freq=2.86 Hz
+eval	lockpitch	202	[PHASE] front_roll_joint: amp=0.279 rad (16.0 deg) phase_vs_RL=+162.5 deg phase_vs_FL=-137.7 deg
+eval	lockpitch	202	[PHASE] waist_pitch_joint: amp=0.026 rad (1.5 deg) phase_vs_RL=-35.9 deg phase_vs_FL=+23.8 deg
+eval	lockpitch	202	[PHASE] waist_yaw_joint: amp=0.034 rad (2.0 deg) phase_vs_RL=-50.3 deg phase_vs_FL=+9.4 deg
+eval	lockpitch	202	[PHASE] rear_roll_joint: amp=0.150 rad (8.6 deg) phase_vs_RL=+49.7 deg phase_vs_FL=+109.4 deg
+eval	lockpitch	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockPitch speed_cmd=8.4 achieved_vx=7.917 mean_root_z=0.286 waist_rms_rad=0.3317 waist_rms_deg=19.00
+eval	lockpitch	303	[GAIT] dominant_freq=2.86 Hz
+eval	lockpitch	303	[PHASE] front_roll_joint: amp=0.194 rad (11.1 deg) phase_vs_RL=+169.6 deg phase_vs_FL=-128.6 deg
+eval	lockpitch	303	[PHASE] waist_pitch_joint: amp=0.040 rad (2.3 deg) phase_vs_RL=-51.6 deg phase_vs_FL=+10.3 deg
+eval	lockpitch	303	[PHASE] waist_yaw_joint: amp=0.028 rad (1.6 deg) phase_vs_RL=-62.5 deg phase_vs_FL=-0.6 deg
+eval	lockpitch	303	[PHASE] rear_roll_joint: amp=0.171 rad (9.8 deg) phase_vs_RL=+69.0 deg phase_vs_FL=+130.8 deg
+eval	lockpitch	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockPitch speed_cmd=8.4 achieved_vx=7.922 mean_root_z=0.286 waist_rms_rad=0.3323 waist_rms_deg=19.04
+eval	lockpitch	404	[GAIT] dominant_freq=2.86 Hz
+eval	lockpitch	404	[PHASE] front_roll_joint: amp=0.181 rad (10.4 deg) phase_vs_RL=+171.3 deg phase_vs_FL=-130.2 deg
+eval	lockpitch	404	[PHASE] waist_pitch_joint: amp=0.024 rad (1.4 deg) phase_vs_RL=-31.3 deg phase_vs_FL=+27.2 deg
+eval	lockpitch	404	[PHASE] waist_yaw_joint: amp=0.029 rad (1.7 deg) phase_vs_RL=-62.1 deg phase_vs_FL=-3.6 deg
+eval	lockpitch	404	[PHASE] rear_roll_joint: amp=0.131 rad (7.5 deg) phase_vs_RL=+54.9 deg phase_vs_FL=+113.4 deg
+eval	lockroll	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockRoll speed_cmd=8.4 achieved_vx=7.825 mean_root_z=0.297 waist_rms_rad=0.0949 waist_rms_deg=5.44
+eval	lockroll	101	[GAIT] dominant_freq=3.00 Hz
+eval	lockroll	101	[PHASE] front_roll_joint: amp=0.051 rad (2.9 deg) phase_vs_RL=+158.3 deg phase_vs_FL=-130.2 deg
+eval	lockroll	101	[PHASE] waist_pitch_joint: amp=0.076 rad (4.4 deg) phase_vs_RL=-11.6 deg phase_vs_FL=+59.9 deg
+eval	lockroll	101	[PHASE] waist_yaw_joint: amp=0.023 rad (1.3 deg) phase_vs_RL=-36.0 deg phase_vs_FL=+35.5 deg
+eval	lockroll	101	[PHASE] rear_roll_joint: amp=0.006 rad (0.3 deg) phase_vs_RL=-5.4 deg phase_vs_FL=+66.0 deg
+eval	lockroll	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockRoll speed_cmd=8.4 achieved_vx=7.897 mean_root_z=0.297 waist_rms_rad=0.0951 waist_rms_deg=5.45
+eval	lockroll	202	[GAIT] dominant_freq=3.00 Hz
+eval	lockroll	202	[PHASE] front_roll_joint: amp=0.029 rad (1.6 deg) phase_vs_RL=+166.1 deg phase_vs_FL=-123.2 deg
+eval	lockroll	202	[PHASE] waist_pitch_joint: amp=0.074 rad (4.3 deg) phase_vs_RL=-5.2 deg phase_vs_FL=+65.5 deg
+eval	lockroll	202	[PHASE] waist_yaw_joint: amp=0.026 rad (1.5 deg) phase_vs_RL=-23.5 deg phase_vs_FL=+47.2 deg
+eval	lockroll	202	[PHASE] rear_roll_joint: amp=0.006 rad (0.3 deg) phase_vs_RL=-3.1 deg phase_vs_FL=+67.6 deg
+eval	lockroll	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockRoll speed_cmd=8.4 achieved_vx=7.895 mean_root_z=0.297 waist_rms_rad=0.0954 waist_rms_deg=5.47
+eval	lockroll	303	[GAIT] dominant_freq=3.00 Hz
+eval	lockroll	303	[PHASE] front_roll_joint: amp=0.037 rad (2.1 deg) phase_vs_RL=-166.4 deg phase_vs_FL=-94.5 deg
+eval	lockroll	303	[PHASE] waist_pitch_joint: amp=0.049 rad (2.8 deg) phase_vs_RL=-15.3 deg phase_vs_FL=+56.6 deg
+eval	lockroll	303	[PHASE] waist_yaw_joint: amp=0.019 rad (1.1 deg) phase_vs_RL=-46.1 deg phase_vs_FL=+25.8 deg
+eval	lockroll	303	[PHASE] rear_roll_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=-22.8 deg phase_vs_FL=+49.1 deg
+eval	lockroll	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockRoll speed_cmd=8.4 achieved_vx=7.902 mean_root_z=0.297 waist_rms_rad=0.0950 waist_rms_deg=5.44
+eval	lockroll	404	[GAIT] dominant_freq=2.86 Hz
+eval	lockroll	404	[PHASE] front_roll_joint: amp=0.037 rad (2.1 deg) phase_vs_RL=+134.5 deg phase_vs_FL=-168.8 deg
+eval	lockroll	404	[PHASE] waist_pitch_joint: amp=0.070 rad (4.0 deg) phase_vs_RL=+0.2 deg phase_vs_FL=+56.9 deg
+eval	lockroll	404	[PHASE] waist_yaw_joint: amp=0.031 rad (1.8 deg) phase_vs_RL=-40.0 deg phase_vs_FL=+16.8 deg
+eval	lockroll	404	[PHASE] rear_roll_joint: amp=0.006 rad (0.3 deg) phase_vs_RL=-15.7 deg phase_vs_FL=+41.1 deg
+eval	lockyaw	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockYaw speed_cmd=8.4 achieved_vx=7.856 mean_root_z=0.297 waist_rms_rad=0.2727 waist_rms_deg=15.63
+eval	lockyaw	101	[GAIT] dominant_freq=3.00 Hz
+eval	lockyaw	101	[PHASE] front_roll_joint: amp=0.221 rad (12.7 deg) phase_vs_RL=+142.6 deg phase_vs_FL=-156.5 deg
+eval	lockyaw	101	[PHASE] waist_pitch_joint: amp=0.057 rad (3.3 deg) phase_vs_RL=-6.7 deg phase_vs_FL=+54.1 deg
+eval	lockyaw	101	[PHASE] waist_yaw_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=-37.2 deg phase_vs_FL=+23.7 deg
+eval	lockyaw	101	[PHASE] rear_roll_joint: amp=0.085 rad (4.8 deg) phase_vs_RL=+18.9 deg phase_vs_FL=+79.7 deg
+eval	lockyaw	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockYaw speed_cmd=8.4 achieved_vx=7.941 mean_root_z=0.296 waist_rms_rad=0.2609 waist_rms_deg=14.95
+eval	lockyaw	202	[GAIT] dominant_freq=3.00 Hz
+eval	lockyaw	202	[PHASE] front_roll_joint: amp=0.246 rad (14.1 deg) phase_vs_RL=+142.0 deg phase_vs_FL=-161.5 deg
+eval	lockyaw	202	[PHASE] waist_pitch_joint: amp=0.064 rad (3.7 deg) phase_vs_RL=-3.8 deg phase_vs_FL=+52.7 deg
+eval	lockyaw	202	[PHASE] waist_yaw_joint: amp=0.009 rad (0.5 deg) phase_vs_RL=+5.7 deg phase_vs_FL=+62.3 deg
+eval	lockyaw	202	[PHASE] rear_roll_joint: amp=0.094 rad (5.4 deg) phase_vs_RL=-3.7 deg phase_vs_FL=+52.9 deg
+eval	lockyaw	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockYaw speed_cmd=8.4 achieved_vx=7.936 mean_root_z=0.296 waist_rms_rad=0.2615 waist_rms_deg=14.98
+eval	lockyaw	303	[GAIT] dominant_freq=3.00 Hz
+eval	lockyaw	303	[PHASE] front_roll_joint: amp=0.155 rad (8.9 deg) phase_vs_RL=+150.8 deg phase_vs_FL=-149.8 deg
+eval	lockyaw	303	[PHASE] waist_pitch_joint: amp=0.052 rad (3.0 deg) phase_vs_RL=-1.1 deg phase_vs_FL=+58.4 deg
+eval	lockyaw	303	[PHASE] waist_yaw_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=-119.5 deg phase_vs_FL=-60.0 deg
+eval	lockyaw	303	[PHASE] rear_roll_joint: amp=0.099 rad (5.7 deg) phase_vs_RL=+31.2 deg phase_vs_FL=+90.7 deg
+eval	lockyaw	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockYaw speed_cmd=8.4 achieved_vx=7.934 mean_root_z=0.296 waist_rms_rad=0.2615 waist_rms_deg=14.98
+eval	lockyaw	404	[GAIT] dominant_freq=3.00 Hz
+eval	lockyaw	404	[PHASE] front_roll_joint: amp=0.227 rad (13.0 deg) phase_vs_RL=+154.1 deg phase_vs_FL=-158.2 deg
+eval	lockyaw	404	[PHASE] waist_pitch_joint: amp=0.083 rad (4.7 deg) phase_vs_RL=+4.0 deg phase_vs_FL=+51.6 deg
+eval	lockyaw	404	[PHASE] waist_yaw_joint: amp=0.010 rad (0.5 deg) phase_vs_RL=-14.1 deg phase_vs_FL=+33.6 deg
+eval	lockyaw	404	[PHASE] rear_roll_joint: amp=0.090 rad (5.2 deg) phase_vs_RL=+15.3 deg phase_vs_FL=+63.0 deg
+eval	onlypitch	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyPitch speed_cmd=8.4 achieved_vx=7.835 mean_root_z=0.294 waist_rms_rad=0.0501 waist_rms_deg=2.87
+eval	onlypitch	101	[GAIT] dominant_freq=3.14 Hz
+eval	onlypitch	101	[PHASE] front_roll_joint: amp=0.032 rad (1.9 deg) phase_vs_RL=+177.6 deg phase_vs_FL=-118.7 deg
+eval	onlypitch	101	[PHASE] waist_pitch_joint: amp=0.048 rad (2.8 deg) phase_vs_RL=+0.9 deg phase_vs_FL=+64.5 deg
+eval	onlypitch	101	[PHASE] waist_yaw_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=-9.4 deg phase_vs_FL=+54.2 deg
+eval	onlypitch	101	[PHASE] rear_roll_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=+168.2 deg phase_vs_FL=-128.2 deg
+eval	onlypitch	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyPitch speed_cmd=8.4 achieved_vx=7.908 mean_root_z=0.294 waist_rms_rad=0.0499 waist_rms_deg=2.86
+eval	onlypitch	202	[GAIT] dominant_freq=3.14 Hz
+eval	onlypitch	202	[PHASE] front_roll_joint: amp=0.039 rad (2.2 deg) phase_vs_RL=+163.8 deg phase_vs_FL=-137.8 deg
+eval	onlypitch	202	[PHASE] waist_pitch_joint: amp=0.050 rad (2.9 deg) phase_vs_RL=+0.8 deg phase_vs_FL=+59.3 deg
+eval	onlypitch	202	[PHASE] waist_yaw_joint: amp=0.008 rad (0.5 deg) phase_vs_RL=-12.4 deg phase_vs_FL=+46.1 deg
+eval	onlypitch	202	[PHASE] rear_roll_joint: amp=0.007 rad (0.4 deg) phase_vs_RL=+169.4 deg phase_vs_FL=-132.1 deg
+eval	onlypitch	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyPitch speed_cmd=8.4 achieved_vx=7.903 mean_root_z=0.294 waist_rms_rad=0.0500 waist_rms_deg=2.87
+eval	onlypitch	303	[GAIT] dominant_freq=3.14 Hz
+eval	onlypitch	303	[PHASE] front_roll_joint: amp=0.045 rad (2.6 deg) phase_vs_RL=-151.2 deg phase_vs_FL=-84.4 deg
+eval	onlypitch	303	[PHASE] waist_pitch_joint: amp=0.060 rad (3.4 deg) phase_vs_RL=-2.9 deg phase_vs_FL=+63.9 deg
+eval	onlypitch	303	[PHASE] waist_yaw_joint: amp=0.003 rad (0.2 deg) phase_vs_RL=-7.7 deg phase_vs_FL=+59.2 deg
+eval	onlypitch	303	[PHASE] rear_roll_joint: amp=0.007 rad (0.4 deg) phase_vs_RL=+131.6 deg phase_vs_FL=-161.6 deg
+eval	onlypitch	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyPitch speed_cmd=8.4 achieved_vx=7.902 mean_root_z=0.294 waist_rms_rad=0.0499 waist_rms_deg=2.86
+eval	onlypitch	404	[GAIT] dominant_freq=3.14 Hz
+eval	onlypitch	404	[PHASE] front_roll_joint: amp=0.028 rad (1.6 deg) phase_vs_RL=-142.0 deg phase_vs_FL=-88.3 deg
+eval	onlypitch	404	[PHASE] waist_pitch_joint: amp=0.062 rad (3.6 deg) phase_vs_RL=+4.7 deg phase_vs_FL=+58.4 deg
+eval	onlypitch	404	[PHASE] waist_yaw_joint: amp=0.013 rad (0.8 deg) phase_vs_RL=-19.9 deg phase_vs_FL=+33.9 deg
+eval	onlypitch	404	[PHASE] rear_roll_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=-151.1 deg phase_vs_FL=-97.4 deg
+eval	onlyroll	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=7.734 mean_root_z=0.287 waist_rms_rad=0.3117 waist_rms_deg=17.86
+eval	onlyroll	101	[GAIT] dominant_freq=2.86 Hz
+eval	onlyroll	101	[PHASE] front_roll_joint: amp=0.261 rad (14.9 deg) phase_vs_RL=-169.6 deg phase_vs_FL=-101.9 deg
+eval	onlyroll	101	[PHASE] waist_pitch_joint: amp=0.046 rad (2.6 deg) phase_vs_RL=-8.4 deg phase_vs_FL=+59.4 deg
+eval	onlyroll	101	[PHASE] waist_yaw_joint: amp=0.023 rad (1.3 deg) phase_vs_RL=-34.7 deg phase_vs_FL=+33.1 deg
+eval	onlyroll	101	[PHASE] rear_roll_joint: amp=0.216 rad (12.4 deg) phase_vs_RL=+53.2 deg phase_vs_FL=+121.0 deg
+eval	onlyroll	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=7.802 mean_root_z=0.287 waist_rms_rad=0.3042 waist_rms_deg=17.43
+eval	onlyroll	202	[GAIT] dominant_freq=2.86 Hz
+eval	onlyroll	202	[PHASE] front_roll_joint: amp=0.268 rad (15.3 deg) phase_vs_RL=-178.2 deg phase_vs_FL=-116.6 deg
+eval	onlyroll	202	[PHASE] waist_pitch_joint: amp=0.027 rad (1.6 deg) phase_vs_RL=+8.4 deg phase_vs_FL=+70.0 deg
+eval	onlyroll	202	[PHASE] waist_yaw_joint: amp=0.017 rad (1.0 deg) phase_vs_RL=-23.9 deg phase_vs_FL=+37.7 deg
+eval	onlyroll	202	[PHASE] rear_roll_joint: amp=0.193 rad (11.0 deg) phase_vs_RL=+48.1 deg phase_vs_FL=+109.7 deg
+eval	onlyroll	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=7.803 mean_root_z=0.287 waist_rms_rad=0.3031 waist_rms_deg=17.37
+eval	onlyroll	303	[GAIT] dominant_freq=2.86 Hz
+eval	onlyroll	303	[PHASE] front_roll_joint: amp=0.278 rad (15.9 deg) phase_vs_RL=-155.3 deg phase_vs_FL=-85.5 deg
+eval	onlyroll	303	[PHASE] waist_pitch_joint: amp=0.047 rad (2.7 deg) phase_vs_RL=-14.3 deg phase_vs_FL=+55.5 deg
+eval	onlyroll	303	[PHASE] waist_yaw_joint: amp=0.026 rad (1.5 deg) phase_vs_RL=-37.3 deg phase_vs_FL=+32.5 deg
+eval	onlyroll	303	[PHASE] rear_roll_joint: amp=0.291 rad (16.7 deg) phase_vs_RL=+59.1 deg phase_vs_FL=+128.9 deg
+eval	onlyroll	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=7.801 mean_root_z=0.287 waist_rms_rad=0.3041 waist_rms_deg=17.42
+eval	onlyroll	404	[GAIT] dominant_freq=3.00 Hz
+eval	onlyroll	404	[PHASE] front_roll_joint: amp=0.240 rad (13.7 deg) phase_vs_RL=-169.3 deg phase_vs_FL=-109.9 deg
+eval	onlyroll	404	[PHASE] waist_pitch_joint: amp=0.035 rad (2.0 deg) phase_vs_RL=-1.0 deg phase_vs_FL=+58.4 deg
+eval	onlyroll	404	[PHASE] waist_yaw_joint: amp=0.018 rad (1.0 deg) phase_vs_RL=-35.6 deg phase_vs_FL=+23.8 deg
+eval	onlyroll	404	[PHASE] rear_roll_joint: amp=0.195 rad (11.2 deg) phase_vs_RL=+45.9 deg phase_vs_FL=+105.3 deg
+eval	onlyyaw	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=7.806 mean_root_z=0.273 waist_rms_rad=0.0747 waist_rms_deg=4.28
+eval	onlyyaw	101	[GAIT] dominant_freq=3.29 Hz
+eval	onlyyaw	101	[PHASE] front_roll_joint: amp=0.045 rad (2.6 deg) phase_vs_RL=-167.3 deg phase_vs_FL=-94.5 deg
+eval	onlyyaw	101	[PHASE] waist_pitch_joint: amp=0.037 rad (2.1 deg) phase_vs_RL=-13.1 deg phase_vs_FL=+59.7 deg
+eval	onlyyaw	101	[PHASE] waist_yaw_joint: amp=0.026 rad (1.5 deg) phase_vs_RL=-40.2 deg phase_vs_FL=+32.6 deg
+eval	onlyyaw	101	[PHASE] rear_roll_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=+177.8 deg phase_vs_FL=-109.5 deg
+eval	onlyyaw	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=7.889 mean_root_z=0.274 waist_rms_rad=0.0745 waist_rms_deg=4.27
+eval	onlyyaw	202	[GAIT] dominant_freq=3.14 Hz
+eval	onlyyaw	202	[PHASE] front_roll_joint: amp=0.039 rad (2.2 deg) phase_vs_RL=-177.5 deg phase_vs_FL=-106.4 deg
+eval	onlyyaw	202	[PHASE] waist_pitch_joint: amp=0.035 rad (2.0 deg) phase_vs_RL=-8.8 deg phase_vs_FL=+62.3 deg
+eval	onlyyaw	202	[PHASE] waist_yaw_joint: amp=0.031 rad (1.8 deg) phase_vs_RL=-22.9 deg phase_vs_FL=+48.2 deg
+eval	onlyyaw	202	[PHASE] rear_roll_joint: amp=0.003 rad (0.2 deg) phase_vs_RL=+170.4 deg phase_vs_FL=-118.5 deg
+eval	onlyyaw	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=7.880 mean_root_z=0.274 waist_rms_rad=0.0747 waist_rms_deg=4.28
+eval	onlyyaw	303	[GAIT] dominant_freq=3.14 Hz
+eval	onlyyaw	303	[PHASE] front_roll_joint: amp=0.048 rad (2.8 deg) phase_vs_RL=-144.0 deg phase_vs_FL=-67.4 deg
+eval	onlyyaw	303	[PHASE] waist_pitch_joint: amp=0.043 rad (2.4 deg) phase_vs_RL=-27.1 deg phase_vs_FL=+49.5 deg
+eval	onlyyaw	303	[PHASE] waist_yaw_joint: amp=0.037 rad (2.1 deg) phase_vs_RL=-38.9 deg phase_vs_FL=+37.7 deg
+eval	onlyyaw	303	[PHASE] rear_roll_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=-16.0 deg phase_vs_FL=+60.5 deg
+eval	onlyyaw	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=7.883 mean_root_z=0.274 waist_rms_rad=0.0745 waist_rms_deg=4.27
+eval	onlyyaw	404	[GAIT] dominant_freq=3.14 Hz
+eval	onlyyaw	404	[PHASE] front_roll_joint: amp=0.045 rad (2.6 deg) phase_vs_RL=-158.5 deg phase_vs_FL=-93.6 deg
+eval	onlyyaw	404	[PHASE] waist_pitch_joint: amp=0.032 rad (1.8 deg) phase_vs_RL=-10.3 deg phase_vs_FL=+54.6 deg
+eval	onlyyaw	404	[PHASE] waist_yaw_joint: amp=0.030 rad (1.7 deg) phase_vs_RL=-36.4 deg phase_vs_FL=+28.4 deg
+eval	onlyyaw	404	[PHASE] rear_roll_joint: amp=0.003 rad (0.2 deg) phase_vs_RL=-177.8 deg phase_vs_FL=-112.9 deg
+retrain	locked	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLocked speed_cmd=8.4 achieved_vx=3.372 mean_root_z=0.262 waist_rms_rad=0.0322 waist_rms_deg=1.85
+retrain	locked	101	[GAIT] dominant_freq=3.43 Hz
+retrain	locked	101	[PHASE] front_roll_joint: amp=0.042 rad (2.4 deg) phase_vs_RL=+134.4 deg phase_vs_FL=-111.7 deg
+retrain	locked	101	[PHASE] waist_pitch_joint: amp=0.017 rad (1.0 deg) phase_vs_RL=-61.4 deg phase_vs_FL=+52.6 deg
+retrain	locked	101	[PHASE] waist_yaw_joint: amp=0.008 rad (0.5 deg) phase_vs_RL=-69.4 deg phase_vs_FL=+44.5 deg
+retrain	locked	101	[PHASE] rear_roll_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=+130.4 deg phase_vs_FL=-115.7 deg
+retrain	locked	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLocked speed_cmd=8.4 achieved_vx=3.585 mean_root_z=0.270 waist_rms_rad=0.0297 waist_rms_deg=1.70
+retrain	locked	202	[GAIT] dominant_freq=3.43 Hz
+retrain	locked	202	[PHASE] front_roll_joint: amp=0.015 rad (0.8 deg) phase_vs_RL=+111.4 deg phase_vs_FL=-160.7 deg
+retrain	locked	202	[PHASE] waist_pitch_joint: amp=0.018 rad (1.0 deg) phase_vs_RL=-85.4 deg phase_vs_FL=+2.5 deg
+retrain	locked	202	[PHASE] waist_yaw_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=+48.1 deg phase_vs_FL=+135.9 deg
+retrain	locked	202	[PHASE] rear_roll_joint: amp=0.003 rad (0.2 deg) phase_vs_RL=+133.3 deg phase_vs_FL=-138.8 deg
+retrain	locked	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLocked speed_cmd=8.4 achieved_vx=3.459 mean_root_z=0.279 waist_rms_rad=0.0323 waist_rms_deg=1.85
+retrain	locked	303	[GAIT] dominant_freq=3.43 Hz
+retrain	locked	303	[PHASE] front_roll_joint: amp=0.015 rad (0.9 deg) phase_vs_RL=+132.8 deg phase_vs_FL=-114.2 deg
+retrain	locked	303	[PHASE] waist_pitch_joint: amp=0.015 rad (0.9 deg) phase_vs_RL=-78.6 deg phase_vs_FL=+34.4 deg
+retrain	locked	303	[PHASE] waist_yaw_joint: amp=0.007 rad (0.4 deg) phase_vs_RL=+93.7 deg phase_vs_FL=-153.3 deg
+retrain	locked	303	[PHASE] rear_roll_joint: amp=0.002 rad (0.1 deg) phase_vs_RL=+125.7 deg phase_vs_FL=-121.3 deg
+retrain	lockpitch	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockPitch speed_cmd=8.4 achieved_vx=7.830 mean_root_z=0.290 waist_rms_rad=0.3020 waist_rms_deg=17.30
+retrain	lockpitch	101	[GAIT] dominant_freq=3.00 Hz
+retrain	lockpitch	101	[PHASE] front_roll_joint: amp=0.219 rad (12.5 deg) phase_vs_RL=+149.1 deg phase_vs_FL=-140.3 deg
+retrain	lockpitch	101	[PHASE] waist_pitch_joint: amp=0.033 rad (1.9 deg) phase_vs_RL=-43.1 deg phase_vs_FL=+27.5 deg
+retrain	lockpitch	101	[PHASE] waist_yaw_joint: amp=0.020 rad (1.1 deg) phase_vs_RL=-60.0 deg phase_vs_FL=+10.5 deg
+retrain	lockpitch	101	[PHASE] rear_roll_joint: amp=0.131 rad (7.5 deg) phase_vs_RL=+55.4 deg phase_vs_FL=+126.0 deg
+retrain	lockpitch	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockPitch speed_cmd=8.4 achieved_vx=7.906 mean_root_z=0.284 waist_rms_rad=0.2612 waist_rms_deg=14.97
+retrain	lockpitch	202	[GAIT] dominant_freq=3.00 Hz
+retrain	lockpitch	202	[PHASE] front_roll_joint: amp=0.232 rad (13.3 deg) phase_vs_RL=+154.9 deg phase_vs_FL=-128.0 deg
+retrain	lockpitch	202	[PHASE] waist_pitch_joint: amp=0.033 rad (1.9 deg) phase_vs_RL=-28.6 deg phase_vs_FL=+48.5 deg
+retrain	lockpitch	202	[PHASE] waist_yaw_joint: amp=0.033 rad (1.9 deg) phase_vs_RL=-40.2 deg phase_vs_FL=+36.8 deg
+retrain	lockpitch	202	[PHASE] rear_roll_joint: amp=0.106 rad (6.1 deg) phase_vs_RL=+24.2 deg phase_vs_FL=+101.2 deg
+retrain	lockpitch	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockPitch speed_cmd=8.4 achieved_vx=7.896 mean_root_z=0.278 waist_rms_rad=0.3304 waist_rms_deg=18.93
+retrain	lockpitch	303	[GAIT] dominant_freq=2.86 Hz
+retrain	lockpitch	303	[PHASE] front_roll_joint: amp=0.159 rad (9.1 deg) phase_vs_RL=+167.4 deg phase_vs_FL=-128.4 deg
+retrain	lockpitch	303	[PHASE] waist_pitch_joint: amp=0.045 rad (2.6 deg) phase_vs_RL=-49.7 deg phase_vs_FL=+14.4 deg
+retrain	lockpitch	303	[PHASE] waist_yaw_joint: amp=0.028 rad (1.6 deg) phase_vs_RL=-59.3 deg phase_vs_FL=+4.8 deg
+retrain	lockpitch	303	[PHASE] rear_roll_joint: amp=0.190 rad (10.9 deg) phase_vs_RL=+54.1 deg phase_vs_FL=+118.3 deg
+retrain	lockroll	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockRoll speed_cmd=8.4 achieved_vx=7.764 mean_root_z=0.296 waist_rms_rad=0.1000 waist_rms_deg=5.73
+retrain	lockroll	101	[GAIT] dominant_freq=3.14 Hz
+retrain	lockroll	101	[PHASE] front_roll_joint: amp=0.044 rad (2.5 deg) phase_vs_RL=+148.7 deg phase_vs_FL=-138.1 deg
+retrain	lockroll	101	[PHASE] waist_pitch_joint: amp=0.057 rad (3.3 deg) phase_vs_RL=-15.1 deg phase_vs_FL=+58.1 deg
+retrain	lockroll	101	[PHASE] waist_yaw_joint: amp=0.018 rad (1.1 deg) phase_vs_RL=-39.1 deg phase_vs_FL=+34.0 deg
+retrain	lockroll	101	[PHASE] rear_roll_joint: amp=0.006 rad (0.3 deg) phase_vs_RL=-5.4 deg phase_vs_FL=+67.8 deg
+retrain	lockroll	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockRoll speed_cmd=8.4 achieved_vx=7.939 mean_root_z=0.297 waist_rms_rad=0.1003 waist_rms_deg=5.75
+retrain	lockroll	202	[GAIT] dominant_freq=3.00 Hz
+retrain	lockroll	202	[PHASE] front_roll_joint: amp=0.038 rad (2.2 deg) phase_vs_RL=+152.4 deg phase_vs_FL=-140.1 deg
+retrain	lockroll	202	[PHASE] waist_pitch_joint: amp=0.056 rad (3.2 deg) phase_vs_RL=-14.2 deg phase_vs_FL=+53.4 deg
+retrain	lockroll	202	[PHASE] waist_yaw_joint: amp=0.020 rad (1.1 deg) phase_vs_RL=-41.5 deg phase_vs_FL=+26.1 deg
+retrain	lockroll	202	[PHASE] rear_roll_joint: amp=0.004 rad (0.3 deg) phase_vs_RL=-18.1 deg phase_vs_FL=+49.5 deg
+retrain	lockroll	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockRoll speed_cmd=8.4 achieved_vx=7.883 mean_root_z=0.296 waist_rms_rad=0.1019 waist_rms_deg=5.84
+retrain	lockroll	303	[GAIT] dominant_freq=2.86 Hz
+retrain	lockroll	303	[PHASE] front_roll_joint: amp=0.038 rad (2.2 deg) phase_vs_RL=+149.7 deg phase_vs_FL=-143.9 deg
+retrain	lockroll	303	[PHASE] waist_pitch_joint: amp=0.061 rad (3.5 deg) phase_vs_RL=-17.8 deg phase_vs_FL=+48.6 deg
+retrain	lockroll	303	[PHASE] waist_yaw_joint: amp=0.026 rad (1.5 deg) phase_vs_RL=-41.6 deg phase_vs_FL=+24.8 deg
+retrain	lockroll	303	[PHASE] rear_roll_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=+1.5 deg phase_vs_FL=+67.9 deg
+retrain	lockyaw	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockYaw speed_cmd=8.4 achieved_vx=7.790 mean_root_z=0.294 waist_rms_rad=0.2645 waist_rms_deg=15.16
+retrain	lockyaw	101	[GAIT] dominant_freq=3.00 Hz
+retrain	lockyaw	101	[PHASE] front_roll_joint: amp=0.220 rad (12.6 deg) phase_vs_RL=+153.9 deg phase_vs_FL=-141.4 deg
+retrain	lockyaw	101	[PHASE] waist_pitch_joint: amp=0.054 rad (3.1 deg) phase_vs_RL=-1.9 deg phase_vs_FL=+62.8 deg
+retrain	lockyaw	101	[PHASE] waist_yaw_joint: amp=0.007 rad (0.4 deg) phase_vs_RL=-9.1 deg phase_vs_FL=+55.6 deg
+retrain	lockyaw	101	[PHASE] rear_roll_joint: amp=0.077 rad (4.4 deg) phase_vs_RL=+26.6 deg phase_vs_FL=+91.3 deg
+retrain	lockyaw	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockYaw speed_cmd=8.4 achieved_vx=7.855 mean_root_z=0.289 waist_rms_rad=0.2291 waist_rms_deg=13.13
+retrain	lockyaw	202	[GAIT] dominant_freq=3.00 Hz
+retrain	lockyaw	202	[PHASE] front_roll_joint: amp=0.215 rad (12.3 deg) phase_vs_RL=+155.2 deg phase_vs_FL=-143.0 deg
+retrain	lockyaw	202	[PHASE] waist_pitch_joint: amp=0.061 rad (3.5 deg) phase_vs_RL=+0.6 deg phase_vs_FL=+62.3 deg
+retrain	lockyaw	202	[PHASE] waist_yaw_joint: amp=0.009 rad (0.5 deg) phase_vs_RL=+10.5 deg phase_vs_FL=+72.3 deg
+retrain	lockyaw	202	[PHASE] rear_roll_joint: amp=0.091 rad (5.2 deg) phase_vs_RL=+5.8 deg phase_vs_FL=+67.6 deg
+retrain	lockyaw	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockYaw speed_cmd=8.4 achieved_vx=7.725 mean_root_z=0.292 waist_rms_rad=0.2642 waist_rms_deg=15.14
+retrain	lockyaw	303	[GAIT] dominant_freq=3.14 Hz
+retrain	lockyaw	303	[PHASE] front_roll_joint: amp=0.200 rad (11.5 deg) phase_vs_RL=+153.0 deg phase_vs_FL=-143.4 deg
+retrain	lockyaw	303	[PHASE] waist_pitch_joint: amp=0.052 rad (3.0 deg) phase_vs_RL=+1.4 deg phase_vs_FL=+65.0 deg
+retrain	lockyaw	303	[PHASE] waist_yaw_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=-52.8 deg phase_vs_FL=+10.8 deg
+retrain	lockyaw	303	[PHASE] rear_roll_joint: amp=0.100 rad (5.7 deg) phase_vs_RL=+54.5 deg phase_vs_FL=+118.1 deg
+retrain	onlypitch	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyPitch speed_cmd=8.4 achieved_vx=7.777 mean_root_z=0.286 waist_rms_rad=0.0517 waist_rms_deg=2.96
+retrain	onlypitch	101	[GAIT] dominant_freq=3.14 Hz
+retrain	onlypitch	101	[PHASE] front_roll_joint: amp=0.034 rad (2.0 deg) phase_vs_RL=+179.9 deg phase_vs_FL=-109.9 deg
+retrain	onlypitch	101	[PHASE] waist_pitch_joint: amp=0.055 rad (3.2 deg) phase_vs_RL=+0.2 deg phase_vs_FL=+70.3 deg
+retrain	onlypitch	101	[PHASE] waist_yaw_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=-8.8 deg phase_vs_FL=+61.4 deg
+retrain	onlypitch	101	[PHASE] rear_roll_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=+172.4 deg phase_vs_FL=-117.4 deg
+retrain	onlypitch	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyPitch speed_cmd=8.4 achieved_vx=7.258 mean_root_z=0.289 waist_rms_rad=0.0479 waist_rms_deg=2.74
+retrain	onlypitch	202	[GAIT] dominant_freq=3.00 Hz
+retrain	onlypitch	202	[PHASE] front_roll_joint: amp=0.027 rad (1.6 deg) phase_vs_RL=-163.3 deg phase_vs_FL=-99.1 deg
+retrain	onlypitch	202	[PHASE] waist_pitch_joint: amp=0.047 rad (2.7 deg) phase_vs_RL=+6.0 deg phase_vs_FL=+70.3 deg
+retrain	onlypitch	202	[PHASE] waist_yaw_joint: amp=0.010 rad (0.6 deg) phase_vs_RL=+7.0 deg phase_vs_FL=+71.3 deg
+retrain	onlypitch	202	[PHASE] rear_roll_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=-160.5 deg phase_vs_FL=-96.2 deg
+retrain	onlypitch	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyPitch speed_cmd=8.4 achieved_vx=7.003 mean_root_z=0.292 waist_rms_rad=0.0475 waist_rms_deg=2.72
+retrain	onlypitch	303	[GAIT] dominant_freq=3.00 Hz
+retrain	onlypitch	303	[PHASE] front_roll_joint: amp=0.033 rad (1.9 deg) phase_vs_RL=-152.4 deg phase_vs_FL=-91.8 deg
+retrain	onlypitch	303	[PHASE] waist_pitch_joint: amp=0.038 rad (2.2 deg) phase_vs_RL=-3.4 deg phase_vs_FL=+57.2 deg
+retrain	onlypitch	303	[PHASE] waist_yaw_joint: amp=0.010 rad (0.6 deg) phase_vs_RL=+11.5 deg phase_vs_FL=+72.1 deg
+retrain	onlypitch	303	[PHASE] rear_roll_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=+167.1 deg phase_vs_FL=-132.3 deg
+retrain	onlyroll	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=3.396 mean_root_z=0.265 waist_rms_rad=0.1547 waist_rms_deg=8.87
+retrain	onlyroll	101	[GAIT] dominant_freq=3.29 Hz
+retrain	onlyroll	101	[PHASE] front_roll_joint: amp=0.159 rad (9.1 deg) phase_vs_RL=+95.3 deg phase_vs_FL=-147.2 deg
+retrain	onlyroll	101	[PHASE] waist_pitch_joint: amp=0.016 rad (0.9 deg) phase_vs_RL=-78.2 deg phase_vs_FL=+39.4 deg
+retrain	onlyroll	101	[PHASE] waist_yaw_joint: amp=0.010 rad (0.6 deg) phase_vs_RL=-28.6 deg phase_vs_FL=+89.0 deg
+retrain	onlyroll	101	[PHASE] rear_roll_joint: amp=0.025 rad (1.5 deg) phase_vs_RL=-41.7 deg phase_vs_FL=+75.9 deg
+retrain	onlyroll	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=3.277 mean_root_z=0.277 waist_rms_rad=0.1209 waist_rms_deg=6.93
+retrain	onlyroll	202	[GAIT] dominant_freq=3.29 Hz
+retrain	onlyroll	202	[PHASE] front_roll_joint: amp=0.141 rad (8.1 deg) phase_vs_RL=+123.8 deg phase_vs_FL=-143.8 deg
+retrain	onlyroll	202	[PHASE] waist_pitch_joint: amp=0.011 rad (0.6 deg) phase_vs_RL=-55.7 deg phase_vs_FL=+36.7 deg
+retrain	onlyroll	202	[PHASE] waist_yaw_joint: amp=0.006 rad (0.3 deg) phase_vs_RL=+161.4 deg phase_vs_FL=-106.2 deg
+retrain	onlyroll	202	[PHASE] rear_roll_joint: amp=0.020 rad (1.1 deg) phase_vs_RL=-60.3 deg phase_vs_FL=+32.0 deg
+retrain	onlyroll	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=6.773 mean_root_z=0.274 waist_rms_rad=0.2264 waist_rms_deg=12.97
+retrain	onlyroll	303	[GAIT] dominant_freq=2.86 Hz
+retrain	onlyroll	303	[PHASE] front_roll_joint: amp=0.146 rad (8.4 deg) phase_vs_RL=-166.9 deg phase_vs_FL=-109.0 deg
+retrain	onlyroll	303	[PHASE] waist_pitch_joint: amp=0.026 rad (1.5 deg) phase_vs_RL=-16.9 deg phase_vs_FL=+41.0 deg
+retrain	onlyroll	303	[PHASE] waist_yaw_joint: amp=0.023 rad (1.3 deg) phase_vs_RL=-22.4 deg phase_vs_FL=+35.5 deg
+retrain	onlyroll	303	[PHASE] rear_roll_joint: amp=0.169 rad (9.7 deg) phase_vs_RL=+67.4 deg phase_vs_FL=+125.3 deg
+retrain	onlyyaw	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=7.790 mean_root_z=0.274 waist_rms_rad=0.0808 waist_rms_deg=4.63
+retrain	onlyyaw	101	[GAIT] dominant_freq=3.14 Hz
+retrain	onlyyaw	101	[PHASE] front_roll_joint: amp=0.040 rad (2.3 deg) phase_vs_RL=-179.6 deg phase_vs_FL=-99.7 deg
+retrain	onlyyaw	101	[PHASE] waist_pitch_joint: amp=0.032 rad (1.9 deg) phase_vs_RL=-18.1 deg phase_vs_FL=+61.8 deg
+retrain	onlyyaw	101	[PHASE] waist_yaw_joint: amp=0.027 rad (1.5 deg) phase_vs_RL=-57.6 deg phase_vs_FL=+22.3 deg
+retrain	onlyyaw	101	[PHASE] rear_roll_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=-165.2 deg phase_vs_FL=-85.3 deg
+retrain	onlyyaw	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=3.478 mean_root_z=0.278 waist_rms_rad=0.0333 waist_rms_deg=1.91
+retrain	onlyyaw	202	[GAIT] dominant_freq=3.29 Hz
+retrain	onlyyaw	202	[PHASE] front_roll_joint: amp=0.019 rad (1.1 deg) phase_vs_RL=+94.6 deg phase_vs_FL=-173.1 deg
+retrain	onlyyaw	202	[PHASE] waist_pitch_joint: amp=0.019 rad (1.1 deg) phase_vs_RL=-76.5 deg phase_vs_FL=+15.9 deg
+retrain	onlyyaw	202	[PHASE] waist_yaw_joint: amp=0.005 rad (0.3 deg) phase_vs_RL=+103.0 deg phase_vs_FL=-164.6 deg
+retrain	onlyyaw	202	[PHASE] rear_roll_joint: amp=0.003 rad (0.2 deg) phase_vs_RL=+98.9 deg phase_vs_FL=-168.7 deg
+retrain	onlyyaw	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=6.891 mean_root_z=0.275 waist_rms_rad=0.0711 waist_rms_deg=4.08
+retrain	onlyyaw	303	[GAIT] dominant_freq=3.00 Hz
+retrain	onlyyaw	303	[PHASE] front_roll_joint: amp=0.047 rad (2.7 deg) phase_vs_RL=-167.2 deg phase_vs_FL=-98.2 deg
+retrain	onlyyaw	303	[PHASE] waist_pitch_joint: amp=0.025 rad (1.5 deg) phase_vs_RL=-24.9 deg phase_vs_FL=+44.1 deg
+retrain	onlyyaw	303	[PHASE] waist_yaw_joint: amp=0.028 rad (1.6 deg) phase_vs_RL=-70.1 deg phase_vs_FL=-1.1 deg
+retrain	onlyyaw	303	[PHASE] rear_roll_joint: amp=0.004 rad (0.2 deg) phase_vs_RL=-18.9 deg phase_vs_FL=+50.1 deg

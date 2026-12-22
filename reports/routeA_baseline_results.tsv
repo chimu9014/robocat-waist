@@ -1,0 +1,34 @@
+probe	flex_mainline	n/a	cmd= 7.5 -> v= 7.09 fall=  0.1% power= 1136.7W cot=1.021
+probe	flex_mainline	n/a	cmd= 8.0 -> v= 7.55 fall=  0.2% power= 1219.0W cot=1.029
+probe	flex_mainline	n/a	cmd= 8.4 -> v= 7.91 fall=  0.0% power= 1287.3W cot=1.037
+probe	flex_mainline	n/a	cmd= 8.5 -> v= 7.99 fall=  0.1% power= 1302.9W cot=1.039
+probe	flex_mainline	n/a	cmd= 9.0 -> v= 8.36 fall=  0.0% power= 1375.8W cot=1.048
+probe	locked	n/a	cmd= 7.5 -> v= 3.28 fall=  0.5% power=  586.1W cot=1.138
+probe	locked	n/a	cmd= 8.0 -> v= 3.30 fall=  1.3% power=  589.7W cot=1.137
+probe	locked	n/a	cmd= 8.4 -> v= 3.38 fall=  0.7% power=  598.2W cot=1.128
+probe	locked	n/a	cmd= 8.5 -> v= 3.39 fall=  0.2% power=  599.3W cot=1.128
+probe	locked	n/a	cmd= 9.0 -> v= 3.44 fall=  0.5% power=  603.7W cot=1.119
+probe	rigid_s101	n/a	cmd= 8.0 -> v= 0.00 fall=100.0% power=    0.0W cot=0.000
+probe	rigid_s101	n/a	cmd= 8.4 -> v= 0.00 fall=100.0% power=    0.0W cot=0.000
+probe	rigid_s101	n/a	cmd= 8.5 -> v= 0.00 fall=100.0% power=    0.0W cot=0.000
+probe	rigid_s101	n/a	cmd= 9.0 -> v= 0.11 fall=100.0% power=   46.7W cot=2.644
+probe	flexfoot_s101	n/a	cmd= 8.0 -> v=-0.05 fall= 99.8% power=   35.5W cot=22.637
+probe	flexfoot_s101	n/a	cmd= 8.4 -> v=-0.06 fall= 99.9% power=   38.3W cot=24.412
+probe	flexfoot_s101	n/a	cmd= 8.5 -> v=-0.03 fall= 99.6% power=   27.1W cot=17.285
+probe	flexfoot_s101	n/a	cmd= 9.0 -> v=-0.01 fall= 99.5% power=   22.8W cot=14.509
+probe	rigid_s202	n/a	cmd= 8.0 -> v=-0.02 fall=100.0% power=   29.3W cot=18.675
+probe	rigid_s202	n/a	cmd= 8.4 -> v=-0.04 fall=100.0% power=   35.6W cot=22.677
+probe	rigid_s202	n/a	cmd= 8.5 -> v=-0.03 fall=100.0% power=   35.3W cot=22.484
+probe	rigid_s202	n/a	cmd= 9.0 -> v=-0.04 fall=100.0% power=   32.8W cot=20.894
+probe	flexfoot_s202	n/a	cmd= 8.0 -> v=-0.03 fall=100.0% power=   36.5W cot=23.268
+probe	flexfoot_s202	n/a	cmd= 8.4 -> v=-0.04 fall=100.0% power=   37.5W cot=23.882
+probe	flexfoot_s202	n/a	cmd= 8.5 -> v=-0.04 fall=100.0% power=   36.8W cot=23.474
+probe	flexfoot_s202	n/a	cmd= 9.0 -> v=-0.03 fall=100.0% power=   34.4W cot=21.920
+probe	rigid_s303	n/a	cmd= 8.0 -> v= 0.00 fall=100.0% power=    0.0W cot=0.000
+probe	rigid_s303	n/a	cmd= 8.4 -> v= 0.00 fall=100.0% power=    0.0W cot=0.000
+probe	rigid_s303	n/a	cmd= 8.5 -> v= 0.00 fall=100.0% power=    0.0W cot=0.000
+probe	rigid_s303	n/a	cmd= 9.0 -> v= 0.00 fall=100.0% power=    0.0W cot=0.000
+probe	flexfoot_s303	n/a	cmd= 8.0 -> v= 0.00 fall= 16.0% power=    3.1W cot=1.967
+probe	flexfoot_s303	n/a	cmd= 8.4 -> v= 0.00 fall= 15.3% power=    3.1W cot=1.963
+probe	flexfoot_s303	n/a	cmd= 8.5 -> v= 0.00 fall= 15.7% power=    3.1W cot=1.984
+probe	flexfoot_s303	n/a	cmd= 9.0 -> v= 0.00 fall= 14.6% power=    3.1W cot=1.988

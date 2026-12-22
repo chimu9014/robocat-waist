@@ -1,0 +1,15 @@
+C1_flex	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahSpine speed_cmd=5.0 achieved_vx=0.000 mean_root_z=0.095 waist_rms_rad=0.0994 waist_rms_deg=5.70
+C1_rigid	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-RigidMocapBasePitchOriginal speed_cmd=5.0 achieved_vx=0.001 mean_root_z=0.089 waist_rms_rad=0.0000 waist_rms_deg=0.00
+C1_flex	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahSpine speed_cmd=5.0 achieved_vx=0.001 mean_root_z=0.095 waist_rms_rad=0.0800 waist_rms_deg=4.59
+C1_rigid	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-RigidMocapBasePitchOriginal speed_cmd=5.0 achieved_vx=0.001 mean_root_z=0.089 waist_rms_rad=0.0000 waist_rms_deg=0.00
+C1_flex	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahSpine speed_cmd=5.0 achieved_vx=0.001 mean_root_z=0.089 waist_rms_rad=0.2915 waist_rms_deg=16.70
+C1_rigid	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-RigidMocapBasePitchOriginal speed_cmd=5.0 achieved_vx=0.003 mean_root_z=0.089 waist_rms_rad=0.0000 waist_rms_deg=0.00
+C2_lockedK2000	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockedK2000 speed_cmd=8.4 achieved_vx=3.354 mean_root_z=0.262 waist_rms_rad=0.0051 waist_rms_deg=0.29
+C2_lockedK2000	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockedK2000 speed_cmd=8.4 achieved_vx=-0.001 mean_root_z=0.137 waist_rms_rad=0.0047 waist_rms_deg=0.27
+C2_lockedK2000	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendLockedK2000 speed_cmd=8.4 achieved_vx=-0.000 mean_root_z=0.101 waist_rms_rad=0.0046 waist_rms_deg=0.26
+C3_onlyroll	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=3.032 mean_root_z=0.255 waist_rms_rad=0.3350 waist_rms_deg=19.19
+C3_onlyroll	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=3.071 mean_root_z=0.251 waist_rms_rad=0.2245 waist_rms_deg=12.86
+C3_onlyroll	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=3.125 mean_root_z=0.238 waist_rms_rad=0.3895 waist_rms_deg=22.32
+C3_onlyyaw	101	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=7.856 mean_root_z=0.279 waist_rms_rad=0.0638 waist_rms_deg=3.65
+C3_onlyyaw	202	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=3.176 mean_root_z=0.273 waist_rms_rad=0.0573 waist_rms_deg=3.28
+C3_onlyyaw	303	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=3.108 mean_root_z=0.243 waist_rms_rad=0.0560 waist_rms_deg=3.21

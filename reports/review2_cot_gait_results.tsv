@@ -1,0 +1,7 @@
+flex_ws	cmd=8.4 -> v=7.88 fall=0.0% cot=1.037 waistP=75.4W legP=1207.5W flight=0.71 stride_f=3.08Hz stride_L=2.56m duty_FL=0.16
+flex_s101	cmd=8.4 -> v=-0.00 fall=0.0% cot=2.241 waistP=1.0W legP=2.5W flight=0.00 stride_f=0.00Hz stride_L=0.00m duty_FL=1.00
+flex_s202	cmd=8.4 -> v=-0.00 fall=2.8% cot=2.313 waistP=0.9W legP=2.8W flight=0.00 stride_f=0.00Hz stride_L=0.00m duty_FL=0.00
+flex_s303	cmd=8.4 -> v=0.00 fall=0.0% cot=1.571 waistP=0.8W legP=1.7W flight=0.00 stride_f=0.00Hz stride_L=0.00m duty_FL=1.00
+locked_s101	cmd=8.4 -> v=3.39 fall=0.1% cot=1.161 waistP=11.9W legP=606.5W flight=0.66 stride_f=3.36Hz stride_L=1.01m duty_FL=0.19
+locked_s202	cmd=8.4 -> v=3.59 fall=0.0% cot=1.204 waistP=9.9W legP=667.9W flight=0.66 stride_f=3.32Hz stride_L=1.08m duty_FL=0.19
+locked_s303	cmd=8.4 -> v=3.45 fall=0.1% cot=1.154 waistP=11.1W legP=614.1W flight=0.66 stride_f=3.25Hz stride_L=1.06m duty_FL=0.19

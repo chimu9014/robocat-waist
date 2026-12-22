@@ -1,0 +1,126 @@
+turnflex	101	  "speed_mean": 3.986,
+turnflex	101	  "yaw_track_err_mean_rad_s": 1.2,
+turnflex	101	  "lateral_vel_mean": 0.047,
+turnflex	101	  "leg_torque_sum_Nm": 60.25,
+turnflex	101	  "waist_yaw_abs_mean_deg": 8.7,
+turnflex	101	  "waist_roll_abs_mean_deg": 53.73
+turnflex	101	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_4mps_a2.5_s101.json
+turnflex	101	  "speed_mean": 4.961,
+turnflex	101	  "yaw_track_err_mean_rad_s": 1.236,
+turnflex	101	  "lateral_vel_mean": 0.115,
+turnflex	101	  "leg_torque_sum_Nm": 62.07,
+turnflex	101	  "waist_yaw_abs_mean_deg": 8.4,
+turnflex	101	  "waist_roll_abs_mean_deg": 51.07
+turnflex	101	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_5mps_a2.5_s101.json
+turnflex	101	  "speed_mean": 4.013,
+turnflex	101	  "yaw_track_err_mean_rad_s": 1.732,
+turnflex	101	  "lateral_vel_mean": 0.106,
+turnflex	101	  "leg_torque_sum_Nm": 60.24,
+turnflex	101	  "waist_yaw_abs_mean_deg": 9.72,
+turnflex	101	  "waist_roll_abs_mean_deg": 50.77
+turnflex	101	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_4mps_a3.5_s101.json
+turnflex	202	  "speed_mean": 3.965,
+turnflex	202	  "yaw_track_err_mean_rad_s": 1.136,
+turnflex	202	  "lateral_vel_mean": -0.196,
+turnflex	202	  "leg_torque_sum_Nm": 64.21,
+turnflex	202	  "waist_yaw_abs_mean_deg": 10.04,
+turnflex	202	  "waist_roll_abs_mean_deg": 46.44
+turnflex	202	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_4mps_a2.5_s202.json
+turnflex	202	  "speed_mean": 4.921,
+turnflex	202	  "yaw_track_err_mean_rad_s": 1.2,
+turnflex	202	  "lateral_vel_mean": -0.234,
+turnflex	202	  "leg_torque_sum_Nm": 67.11,
+turnflex	202	  "waist_yaw_abs_mean_deg": 9.85,
+turnflex	202	  "waist_roll_abs_mean_deg": 43.66
+turnflex	202	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_5mps_a2.5_s202.json
+turnflex	202	  "speed_mean": 3.984,
+turnflex	202	  "yaw_track_err_mean_rad_s": 1.677,
+turnflex	202	  "lateral_vel_mean": -0.195,
+turnflex	202	  "leg_torque_sum_Nm": 64.85,
+turnflex	202	  "waist_yaw_abs_mean_deg": 10.92,
+turnflex	202	  "waist_roll_abs_mean_deg": 43.4
+turnflex	202	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_4mps_a3.5_s202.json
+turnflex	303	  "speed_mean": 3.85,
+turnflex	303	  "yaw_track_err_mean_rad_s": 1.222,
+turnflex	303	  "lateral_vel_mean": -0.053,
+turnflex	303	  "leg_torque_sum_Nm": 62.0,
+turnflex	303	  "waist_yaw_abs_mean_deg": 9.65,
+turnflex	303	  "waist_roll_abs_mean_deg": 51.31
+turnflex	303	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_4mps_a2.5_s303.json
+turnflex	303	  "speed_mean": 4.788,
+turnflex	303	  "yaw_track_err_mean_rad_s": 1.253,
+turnflex	303	  "lateral_vel_mean": -0.123,
+turnflex	303	  "leg_torque_sum_Nm": 64.24,
+turnflex	303	  "waist_yaw_abs_mean_deg": 9.56,
+turnflex	303	  "waist_roll_abs_mean_deg": 49.7
+turnflex	303	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_5mps_a2.5_s303.json
+turnflex	303	  "speed_mean": 3.859,
+turnflex	303	  "yaw_track_err_mean_rad_s": 1.754,
+turnflex	303	  "lateral_vel_mean": -0.105,
+turnflex	303	  "leg_torque_sum_Nm": 63.0,
+turnflex	303	  "waist_yaw_abs_mean_deg": 10.05,
+turnflex	303	  "waist_roll_abs_mean_deg": 49.42
+turnflex	303	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnflex_4mps_a3.5_s303.json
+turnlocked	101	  "speed_mean": 3.98,
+turnlocked	101	  "yaw_track_err_mean_rad_s": 1.287,
+turnlocked	101	  "lateral_vel_mean": 0.266,
+turnlocked	101	  "leg_torque_sum_Nm": 68.69,
+turnlocked	101	  "waist_yaw_abs_mean_deg": 2.09,
+turnlocked	101	  "waist_roll_abs_mean_deg": 2.53
+turnlocked	101	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_4mps_a2.5_s101.json
+turnlocked	101	  "speed_mean": 4.948,
+turnlocked	101	  "yaw_track_err_mean_rad_s": 1.308,
+turnlocked	101	  "lateral_vel_mean": 0.215,
+turnlocked	101	  "leg_torque_sum_Nm": 71.37,
+turnlocked	101	  "waist_yaw_abs_mean_deg": 2.22,
+turnlocked	101	  "waist_roll_abs_mean_deg": 2.54
+turnlocked	101	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_5mps_a2.5_s101.json
+turnlocked	101	  "speed_mean": 3.99,
+turnlocked	101	  "yaw_track_err_mean_rad_s": 1.854,
+turnlocked	101	  "lateral_vel_mean": 0.329,
+turnlocked	101	  "leg_torque_sum_Nm": 68.66,
+turnlocked	101	  "waist_yaw_abs_mean_deg": 2.13,
+turnlocked	101	  "waist_roll_abs_mean_deg": 2.74
+turnlocked	101	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_4mps_a3.5_s101.json
+turnlocked	202	  "speed_mean": 3.956,
+turnlocked	202	  "yaw_track_err_mean_rad_s": 1.344,
+turnlocked	202	  "lateral_vel_mean": -0.133,
+turnlocked	202	  "leg_torque_sum_Nm": 66.75,
+turnlocked	202	  "waist_yaw_abs_mean_deg": 2.14,
+turnlocked	202	  "waist_roll_abs_mean_deg": 2.4
+turnlocked	202	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_4mps_a2.5_s202.json
+turnlocked	202	  "speed_mean": 4.921,
+turnlocked	202	  "yaw_track_err_mean_rad_s": 1.345,
+turnlocked	202	  "lateral_vel_mean": -0.154,
+turnlocked	202	  "leg_torque_sum_Nm": 69.96,
+turnlocked	202	  "waist_yaw_abs_mean_deg": 2.29,
+turnlocked	202	  "waist_roll_abs_mean_deg": 2.42
+turnlocked	202	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_5mps_a2.5_s202.json
+turnlocked	202	  "speed_mean": 3.967,
+turnlocked	202	  "yaw_track_err_mean_rad_s": 1.919,
+turnlocked	202	  "lateral_vel_mean": -0.059,
+turnlocked	202	  "leg_torque_sum_Nm": 67.29,
+turnlocked	202	  "waist_yaw_abs_mean_deg": 2.11,
+turnlocked	202	  "waist_roll_abs_mean_deg": 2.59
+turnlocked	202	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_4mps_a3.5_s202.json
+turnlocked	303	  "speed_mean": 3.928,
+turnlocked	303	  "yaw_track_err_mean_rad_s": 1.298,
+turnlocked	303	  "lateral_vel_mean": -0.118,
+turnlocked	303	  "leg_torque_sum_Nm": 67.71,
+turnlocked	303	  "waist_yaw_abs_mean_deg": 2.23,
+turnlocked	303	  "waist_roll_abs_mean_deg": 2.65
+turnlocked	303	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_4mps_a2.5_s303.json
+turnlocked	303	  "speed_mean": 4.877,
+turnlocked	303	  "yaw_track_err_mean_rad_s": 1.312,
+turnlocked	303	  "lateral_vel_mean": -0.047,
+turnlocked	303	  "leg_torque_sum_Nm": 70.13,
+turnlocked	303	  "waist_yaw_abs_mean_deg": 2.41,
+turnlocked	303	  "waist_roll_abs_mean_deg": 2.58
+turnlocked	303	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_5mps_a2.5_s303.json
+turnlocked	303	  "speed_mean": 3.936,
+turnlocked	303	  "yaw_track_err_mean_rad_s": 1.857,
+turnlocked	303	  "lateral_vel_mean": -0.161,
+turnlocked	303	  "leg_torque_sum_Nm": 68.14,
+turnlocked	303	  "waist_yaw_abs_mean_deg": 2.26,
+turnlocked	303	  "waist_roll_abs_mean_deg": 2.75
+turnlocked	303	[RESULT] wrote D:\IsaacLabRL\workspace\robocat\reports\s_path_soft_turnlocked_4mps_a3.5_s303.json

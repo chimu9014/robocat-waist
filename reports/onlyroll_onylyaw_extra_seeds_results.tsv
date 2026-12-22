@@ -1,0 +1,24 @@
+onlyroll	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=3.440 mean_root_z=0.284 waist_rms_rad=0.1168 waist_rms_deg=6.69
+onlyroll	404	[GAIT] dominant_freq=3.43 Hz
+onlyroll	404	[PHASE] front_roll_joint: amp=0.121 rad (7.0 deg) phase_vs_RL=+116.4 deg phase_vs_FL=-129.4 deg
+onlyroll	404	[PHASE] waist_pitch_joint: amp=0.014 rad (0.8 deg) phase_vs_RL=-72.7 deg phase_vs_FL=+41.5 deg
+onlyroll	404	[PHASE] waist_yaw_joint: amp=0.008 rad (0.5 deg) phase_vs_RL=-59.5 deg phase_vs_FL=+54.7 deg
+onlyroll	404	[PHASE] rear_roll_joint: amp=0.034 rad (1.9 deg) phase_vs_RL=-159.1 deg phase_vs_FL=-44.9 deg
+onlyroll	505	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyRoll speed_cmd=8.4 achieved_vx=3.300 mean_root_z=0.277 waist_rms_rad=0.1354 waist_rms_deg=7.76
+onlyroll	505	[GAIT] dominant_freq=3.29 Hz
+onlyroll	505	[PHASE] front_roll_joint: amp=0.197 rad (11.3 deg) phase_vs_RL=+119.5 deg phase_vs_FL=-121.9 deg
+onlyroll	505	[PHASE] waist_pitch_joint: amp=0.018 rad (1.0 deg) phase_vs_RL=-75.8 deg phase_vs_FL=+42.8 deg
+onlyroll	505	[PHASE] waist_yaw_joint: amp=0.006 rad (0.3 deg) phase_vs_RL=+99.4 deg phase_vs_FL=-142.0 deg
+onlyroll	505	[PHASE] rear_roll_joint: amp=0.052 rad (3.0 deg) phase_vs_RL=+47.1 deg phase_vs_FL=+165.7 deg
+onlyyaw	404	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=0.001 mean_root_z=0.148 waist_rms_rad=0.0607 waist_rms_deg=3.48
+onlyyaw	404	[GAIT] dominant_freq=2.29 Hz
+onlyyaw	404	[PHASE] front_roll_joint: amp=0.011 rad (0.6 deg) phase_vs_RL=-59.4 deg phase_vs_FL=-89.3 deg
+onlyyaw	404	[PHASE] waist_pitch_joint: amp=0.000 rad (0.0 deg) phase_vs_RL=+1.1 deg phase_vs_FL=-28.8 deg
+onlyyaw	404	[PHASE] waist_yaw_joint: amp=0.000 rad (0.0 deg) phase_vs_RL=-27.6 deg phase_vs_FL=-57.5 deg
+onlyyaw	404	[PHASE] rear_roll_joint: amp=0.001 rad (0.1 deg) phase_vs_RL=-66.6 deg phase_vs_FL=-96.6 deg
+onlyyaw	505	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendOnlyYaw speed_cmd=8.4 achieved_vx=7.596 mean_root_z=0.278 waist_rms_rad=0.0757 waist_rms_deg=4.34
+onlyyaw	505	[GAIT] dominant_freq=3.14 Hz
+onlyyaw	505	[PHASE] front_roll_joint: amp=0.040 rad (2.3 deg) phase_vs_RL=-121.8 deg phase_vs_FL=-50.1 deg
+onlyyaw	505	[PHASE] waist_pitch_joint: amp=0.040 rad (2.3 deg) phase_vs_RL=-19.7 deg phase_vs_FL=+52.0 deg
+onlyyaw	505	[PHASE] waist_yaw_joint: amp=0.038 rad (2.2 deg) phase_vs_RL=-36.5 deg phase_vs_FL=+35.2 deg
+onlyyaw	505	[PHASE] rear_roll_joint: amp=0.003 rad (0.2 deg) phase_vs_RL=-40.4 deg phase_vs_FL=+31.3 deg

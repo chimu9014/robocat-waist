@@ -1,0 +1,12 @@
+rigid_basepitch_s101	cmd= 8.0 -> v=-0.02 fall=100.0% power=   24.1W cot=15.334
+rigid_basepitch_s101	cmd= 8.4 -> v=-0.02 fall=100.0% power=   21.6W cot=13.788
+rigid_basepitch_s101	cmd= 8.5 -> v=-0.02 fall=100.0% power=   20.7W cot=13.160
+rigid_basepitch_s101	cmd= 9.0 -> v=-0.01 fall=100.0% power=   21.6W cot=13.772
+rigid_basepitch_s202	cmd= 8.0 -> v= 2.34 fall=100.0% power=  306.6W cot=0.834
+rigid_basepitch_s202	cmd= 8.4 -> v= 3.14 fall=100.0% power=  337.0W cot=0.683
+rigid_basepitch_s202	cmd= 8.5 -> v= 2.12 fall=100.0% power=  312.5W cot=0.939
+rigid_basepitch_s202	cmd= 9.0 -> v= 3.24 fall=100.0% power=  351.7W cot=0.692
+rigid_basepitch_s303	cmd= 8.0 -> v= 2.36 fall=100.0% power=  271.5W cot=0.734
+rigid_basepitch_s303	cmd= 8.4 -> v= 2.09 fall=100.0% power=  256.4W cot=0.783
+rigid_basepitch_s303	cmd= 8.5 -> v= 0.07 fall=100.0% power=   25.1W cot=2.370
+rigid_basepitch_s303	cmd= 9.0 -> v=-0.05 fall=100.0% power=  128.4W cot=81.789

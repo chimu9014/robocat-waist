@@ -1,0 +1,6 @@
+nopitch	42	[RESULT] task=Isaac-Velocity-Flat-RoboCat-MocapCheetahBody2xFullextendNoPitchRew speed_cmd=8.4 achieved_vx=-0.001 mean_root_z=0.129 waist_rms_rad=0.6501 waist_rms_deg=37.25
+nopitch	42	[GAIT] dominant_freq=0.57 Hz
+nopitch	42	[PHASE] front_roll_joint: amp=0.001 rad (0.0 deg) phase_vs_RL=-138.3 deg phase_vs_FL=-113.2 deg
+nopitch	42	[PHASE] waist_pitch_joint: amp=0.000 rad (0.0 deg) phase_vs_RL=-168.2 deg phase_vs_FL=-143.1 deg
+nopitch	42	[PHASE] waist_yaw_joint: amp=0.000 rad (0.0 deg) phase_vs_RL=+135.8 deg phase_vs_FL=+160.9 deg
+nopitch	42	[PHASE] rear_roll_joint: amp=0.002 rad (0.1 deg) phase_vs_RL=-71.9 deg phase_vs_FL=-46.8 deg

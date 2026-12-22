@@ -1,0 +1,6 @@
+onlypitch_s101	cmd=8.4 -> v=7.84 fall=0.0% cot=0.988 waistP=73.8W legP=1141.8W flight=0.72 stride_f=2.91Hz stride_L=2.69m duty_FL=0.15
+onlypitch_s202	cmd=8.4 -> v=7.71 fall=0.1% cot=1.005 waistP=70.2W legP=1144.8W flight=0.73 stride_f=2.85Hz stride_L=2.70m duty_FL=0.14
+onlypitch_s303	cmd=8.4 -> v=7.63 fall=0.0% cot=1.000 waistP=57.6W legP=1138.8W flight=0.73 stride_f=2.86Hz stride_L=2.67m duty_FL=0.15
+locked_s101	cmd=8.4 -> v=3.09 fall=0.0% cot=1.116 waistP=9.8W legP=532.0W flight=0.70 stride_f=3.47Hz stride_L=0.89m duty_FL=0.16
+locked_s202	cmd=8.4 -> v=3.04 fall=0.3% cot=1.135 waistP=13.2W legP=528.8W flight=0.69 stride_f=3.42Hz stride_L=0.89m duty_FL=0.23
+locked_s303	cmd=8.4 -> v=3.06 fall=0.1% cot=1.094 waistP=12.2W legP=513.4W flight=0.66 stride_f=3.69Hz stride_L=0.83m duty_FL=0.19

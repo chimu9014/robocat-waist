@@ -1,0 +1,9 @@
+rigid_matched_s101	cmd= 7.5 -> v= 3.03 fall=  0.0% power=  341.3W cot=0.718
+rigid_matched_s101	cmd= 8.4 -> v= 3.05 fall=  0.0% power=  347.7W cot=0.727
+rigid_matched_s101	cmd= 9.0 -> v= 3.06 fall=  0.0% power=  351.3W cot=0.731
+rigid_matched_s202	cmd= 7.5 -> v= 0.00 fall=  0.0% power=    9.3W cot=5.934
+rigid_matched_s202	cmd= 8.4 -> v= 0.00 fall=  0.0% power=    9.3W cot=5.929
+rigid_matched_s202	cmd= 9.0 -> v= 0.00 fall=  0.0% power=    9.4W cot=5.968
+rigid_matched_s303	cmd= 7.5 -> v= 3.28 fall=  0.0% power=  563.8W cot=1.096
+rigid_matched_s303	cmd= 8.4 -> v= 3.37 fall=  0.0% power=  577.0W cot=1.090
+rigid_matched_s303	cmd= 9.0 -> v= 3.43 fall=  0.0% power=  583.7W cot=1.085

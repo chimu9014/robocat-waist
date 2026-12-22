@@ -1,0 +1,12 @@
+# Pinned versions used for the experiments in the accompanying paper.
+# Install Isaac Sim 6.2.0 first, then Isaac Lab 28.0.0, then the Python packages below.
+
+python==3.12.15
+isaacsim==6.2.0.0
+isaaclab==28.0.0
+isaaclab_assets==2.0.1
+isaaclab_tasks==25.2.0
+isaaclab_rl==1.5.1
+torch==2.11.0+cu130
+
+# RSL-RL is installed from source in the reference environment and has no version metadata.
